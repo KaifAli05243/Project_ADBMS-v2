@@ -1,0 +1,14 @@
+# Ignore data output folders
+csv_out/
+csv_outpython/
+profile_out/
+
+# Ignore data files
+*.csv
+*.xml
+*.zip
+*.pdf
+
+# Ignore system files
+.DS_Store
+__pycache__/
