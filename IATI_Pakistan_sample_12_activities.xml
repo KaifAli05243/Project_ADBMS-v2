@@ -1,0 +1,1419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SAMPLE: 12 of 11,163 activities cut verbatim from IATI_Dataset_-_Pakistan.xml; contact e-mail/phone/person-name masked. -->
+<iati-activities version="2.03" generated-datetime="2026-12-04T06:29:25.797Z">
+<iati-activity xml:lang="en" default-currency="USD" hierarchy="1" last-updated-datetime="2026-11-03T17:06:49" humanitarian="0">
+    <iati-identifier>DAC-1601-OPP1149708</iati-identifier>
+    <reporting-org ref="DAC-1601" type="60" secondary-reporter="0">
+      <narrative>Gates Foundation</narrative>
+    </reporting-org>
+    <title>
+      <narrative>IFI: JICA Pakistan (II)</narrative>
+    </title>
+    <description type="2">
+      <narrative>to support eradication of Polio in Pakistan of IFI: JICA Pakistan (II) from 2016-05-20 to 2056-04-30. Grantee name: Government of Japan.</narrative>
+    </description>
+    <participating-org ref="DAC-1601" type="60" role="1">
+      <narrative>Gates Foundation</narrative>
+    </participating-org>
+    <participating-org role="4" ref="XM-DAC-13000" type="10" crs-channel-code="13000">
+      <narrative>Government of Japan</narrative>
+    </participating-org>
+    <activity-status code="2"/>
+    <activity-date type="1" iso-date="2016-05-20">
+      <narrative>Planned start date of the activity</narrative>
+    </activity-date>
+    <activity-date type="2" iso-date="2016-05-20"/>
+    <activity-date type="3" iso-date="2056-04-30"/>
+    <contact-info type="1">
+      <email>REDACTED</email>
+      <mailing-address>
+        <narrative>PO Box 23350 Seattle, WA 98102-0650</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="4"/>
+    <recipient-country code="PK" percentage="100.0"/>
+    <location>
+      <location-reach code="2"/>
+      <name>
+        <narrative>Pakistan</narrative>
+      </name>
+      <description>
+        <narrative>Pakistan</narrative>
+      </description>
+      <exactness code="2"/>
+    </location>
+    <sector percentage="100.0" code="60061" vocabulary="1"/>
+    <policy-marker code="9" significance="0" vocabulary="1"/>
+    <collaboration-type code="6"/>
+    <default-flow-type code="30"/>
+    <default-finance-type code="110"/>
+    <default-aid-type code="F01" vocabulary="1"/>
+    <default-tied-status code="5"/>
+    <budget type="1" status="2">
+      <period-start iso-date="2022-01-01"/>
+      <period-end iso-date="2022-12-31"/>
+      <value currency="USD" value-date="2022-01-01">56644.18</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2023-01-01"/>
+      <period-end iso-date="2023-12-31"/>
+      <value currency="USD" value-date="2023-01-01">43852.98</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2024-01-01"/>
+      <period-end iso-date="2024-12-31"/>
+      <value currency="USD" value-date="2024-01-01">41002.74</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2025-01-01"/>
+      <period-end iso-date="2025-12-31"/>
+      <value currency="USD" value-date="2025-01-01">42495.60</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2026-01-01"/>
+      <period-end iso-date="2026-12-31"/>
+      <value currency="USD" value-date="2026-01-01">1335537.00</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2027-01-01"/>
+      <period-end iso-date="2027-12-31"/>
+      <value currency="USD" value-date="2027-01-01">774600.43</value>
+    </budget>
+    <planned-disbursement type="1">
+      <period-start iso-date="2026-01-01"/>
+      <period-end iso-date="2026-03-31"/>
+      <value currency="USD" value-date="2026-01-01">0.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+    </planned-disbursement>
+    <planned-disbursement type="1">
+      <period-start iso-date="2026-04-01"/>
+      <period-end iso-date="2026-06-30"/>
+      <value currency="USD" value-date="2026-04-01">0.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+    </planned-disbursement>
+    <planned-disbursement type="1">
+      <period-start iso-date="2026-07-01"/>
+      <period-end iso-date="2026-09-30"/>
+      <value currency="USD" value-date="2026-07-01">0.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+    </planned-disbursement>
+    <planned-disbursement type="1">
+      <period-start iso-date="2026-10-01"/>
+      <period-end iso-date="2026-12-31"/>
+      <value currency="USD" value-date="2026-10-01">0.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+    </planned-disbursement>
+    <planned-disbursement type="1">
+      <period-start iso-date="2027-01-01"/>
+      <period-end iso-date="2027-03-31"/>
+      <value currency="USD" value-date="2027-01-01">0.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+    </planned-disbursement>
+    <planned-disbursement type="1">
+      <period-start iso-date="2027-04-01"/>
+      <period-end iso-date="2027-06-30"/>
+      <value currency="USD" value-date="2027-04-01">774600.43</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+    </planned-disbursement>
+    <planned-disbursement type="1">
+      <period-start iso-date="2027-07-01"/>
+      <period-end iso-date="2027-09-30"/>
+      <value currency="USD" value-date="2027-07-01">0.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+    </planned-disbursement>
+    <planned-disbursement type="1">
+      <period-start iso-date="2027-10-01"/>
+      <period-end iso-date="2027-12-31"/>
+      <value currency="USD" value-date="2027-10-01">774224.05</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+    </planned-disbursement>
+    <capital-spend percentage="0"/>
+    <transaction>
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2016-05-20"/>
+      <value currency="USD" value-date="2016-05-20">79430742.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2022-05-26"/>
+      <value currency="USD" value-date="2022-05-26">35000.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2022-11-03"/>
+      <value currency="USD" value-date="2022-11-03">21644.18</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2023-05-11"/>
+      <value currency="USD" value-date="2023-05-11">22909.80</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2023-11-07"/>
+      <value currency="USD" value-date="2023-11-07">20943.18</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2024-05-02"/>
+      <value currency="USD" value-date="2024-05-02">19862.75</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2024-10-17"/>
+      <value currency="USD" value-date="2024-10-17">21139.99</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2025-05-07"/>
+      <value currency="USD" value-date="2025-05-07">21810.30</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2025-10-09"/>
+      <value currency="USD" value-date="2025-10-09">20685.30</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2026-04-09"/>
+      <value currency="USD" value-date="2026-04-09">668023.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2026-10-16"/>
+      <value currency="USD" value-date="2026-10-16">667514.00</value>
+      <provider-org type="60" ref="DAC-1601">
+        <narrative>Gates Foundation</narrative>
+      </provider-org>
+      <receiver-org>
+        <narrative>Government of Japan</narrative>
+      </receiver-org>
+      <disbursement-channel code="4"/>
+    </transaction>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work/grant-opportunities" format="text/html">
+      <title>
+        <narrative>Tenders</narrative>
+      </title>
+      <category code="A10"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://docs.gatesfoundation.org/documents/TI_Contributions.xlsx" format="text/html">
+      <title>
+        <narrative>Revenue</narrative>
+      </title>
+      <category code="B01"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/financials/annual-reports" format="text/html">
+      <title>
+        <narrative>Annual report</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/evaluation-policy" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/committed-grants" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/information-sharing-approach" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work/our-commitment-to-grantees" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/ideas/media-center" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/ideas/annual-letters" format="text/html">
+      <title>
+        <narrative>Institutional Strategy Paper</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/open-access-policy" format="text/html">
+      <title>
+        <narrative>Open access policy</narrative>
+      </title>
+      <category code="B02"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/our-work" format="text/html">
+      <title>
+        <narrative>Aid Allocation Policy</narrative>
+      </title>
+      <category code="B04"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work/grant-applicant-faq" format="text/html">
+      <title>
+        <narrative>Procurement Policy and Procedure</narrative>
+      </title>
+      <category code="B05"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/financials" format="text/html">
+      <title>
+        <narrative>Institutional Audit Report</narrative>
+      </title>
+      <category code="B06"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/financials" format="text/html">
+      <title>
+        <narrative>Country Audit Report</narrative>
+      </title>
+      <category code="B07"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/how-we-work/what-we-do-not-fund" format="text/html">
+      <title>
+        <narrative>Exclusions Policy</narrative>
+      </title>
+      <category code="B08"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/our-work" format="text/html">
+      <title>
+        <narrative>Thematic Strategy</narrative>
+      </title>
+      <category code="B12"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/evaluation-policy" format="text/html">
+      <title>
+        <narrative>Evaluations policy</narrative>
+      </title>
+      <category code="B14"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org/about/policies-and-resources/global-access-statement" format="text/html">
+      <title>
+        <narrative>General terms and conditions</narrative>
+      </title>
+      <category code="B15"/>
+      <language code="en"/>
+    </document-link>
+    <document-link url="https://www.gatesfoundation.org" format="text/html">
+      <title>
+        <narrative>Organization web page</narrative>
+      </title>
+      <category code="B16"/>
+      <language code="en"/>
+    </document-link>
+  </iati-activity>
+<iati-activity xmlns:cerf="http://cerf-gms.unocha.org/CERF01" xml:lang="en" default-currency="USD" hierarchy="1" humanitarian="1" last-updated-datetime="2016-02-09T00:00:00" budget-not-provided="3"><iati-identifier>XM-OCHA-CERF-15-RR-WFP-066</iati-identifier><reporting-org ref="XM-OCHA-CERF" type="40"><narrative>UNOCHA - Central Emergency Response Fund (CERF)</narrative></reporting-org><title><narrative>Emergency Life-saving Nutrition services for the returning IDPS (Moderately acute malnourished children (6-59 months) and Pregnant &amp; lactating women) in Kurram, Khyber and South Waziristan agencies of FATA</narrative></title><description type="1"><narrative>The project objective is to ensure equitable access to life saving nutritional services for returning FATA IDPs vulnerable children 6-59months of age (boys and girls) at the community and health facilities levels.. The returning IDPs  malnourished children 6-59months of age in Kurram, Khyber and SWA agencies will be managed for moderate acute malnutrition and prevented from Severe acute malnutrition.
+
+Total requirement:  $29,741,859
+Funding to date:  $26,677,914
+CERF requested: $200,000</narrative></description><participating-org ref="XM-OCHA-CERF" role="1" activity-id="XM-OCHA-CERF" type="40" crs-channel-code="41147"><narrative>
+            OCHA Central Emergency Response Fund (CERF)
+          </narrative></participating-org><participating-org ref="XM-DAC-41140" role="2" type="40"><narrative>United Nations World Food Programme (WFP)</narrative></participating-org><other-identifier ref="15-RR-WFP-066" type="A1"><owner-org ref="XM-OCHA-CERF"><narrative>UN OCHA Central Emergency Response Fund (CERF)</narrative></owner-org></other-identifier><activity-status code="4"/><activity-date iso-date="2015-10-14" type="2"><narrative>2015-10-14</narrative></activity-date><activity-date iso-date="2016-04-14" type="4"><narrative>2016-04-14</narrative></activity-date><contact-info type="1"><organisation><narrative>
+              UN Office for the Coordination of Humanitarian Affairs (OCHA)
+            </narrative></organisation><department><narrative>
+              Central Emergency Response Fund (CERF) secretariat
+            </narrative></department><email>REDACTED</email><website>http://www.unocha.org/cerf/</website><mailing-address><narrative>
+              United Nations Office for the Coordination of Humanitarian Affairs (OCHA), Central Emergency Response Fund (CERF), 2 United Nations Plaza (DC2), East 44th street (13th floor), United Nations, New York, USA
+            </narrative></mailing-address></contact-info><activity-scope code="4"/><recipient-country code="PK" percentage="100"/><location><location-reach code="1"/><name><narrative>Kurram, Khyber and South Waziristan agencies of FATA, Pakistan</narrative></name><point srsName="http://www.opengis.net/def/crs/EPSG/0/4326"><pos>33.6959750 70.3360691</pos></point><exactness code="2"/></location><location><location-reach code="1"/><name><narrative>Kurram, Pakistan</narrative></name><point srsName="http://www.opengis.net/def/crs/EPSG/0/4326"><pos>33.6959750 70.3360691</pos></point><exactness code="2"/></location><location><location-reach code="1"/><name><narrative>Khyber and South Waziristan agencies of FATA, Pakistan</narrative></name><point srsName="http://www.opengis.net/def/crs/EPSG/0/4326"><pos>32.3202371 69.8597406</pos></point><exactness code="2"/></location><humanitarian-scope type="2" vocabulary="2-1" code="PAK-15/H/75661/561"><narrative>PAKISTAN        DISPLACEMENT        2015</narrative></humanitarian-scope><collaboration-type code="4"/><default-flow-type code="10"/><default-finance-type code="110"/><default-aid-type code="C01"/><default-tied-status code="5"/><capital-spend percentage="0"/><transaction ref="XM-OCHA-CERF-15-RR-WFP-066" humanitarian="1"><transaction-type code="3"/><transaction-date iso-date="2015-10-14"/><value currency="USD" value-date="2015-10-14">200000.0000</value><description><narrative>
+            Disbursement to CERF Project Emergency Life-saving Nutrition services for the returning IDPS (Moderately acute malnourished children (6-59 months) and Pregnant &amp; lactating women) in Kurram, Khyber and South Waziristan agencies of FATA</narrative></description><provider-org ref="XM-OCHA-CERF" type="40"><narrative>OCHA Central Emergency Response Fund (CERF)</narrative></provider-org><receiver-org ref="XM-DAC-41140"><narrative>United Nations World Food Programme (WFP)</narrative></receiver-org><disbursement-channel code="2"/><sector vocabulary="1" code="72010"/></transaction><document-link format="application/pdf" url="https://www.unocha.org/cerf/sites/default/files/CERF/HCRCReports/15-RR-PAK-16807-NR02_Pakistan_RCHC.Report.pdf"><title><narrative>
+                RESIDENT / HUMANITARIAN COORDINATOR REPORT ON THE USE OF CERF FUNDS PAKISTAN        RAPID RESPONSE        DISPLACEMENT        2015</narrative></title><category code="A07"/></document-link><conditions attached="1"><condition type="2"><narrative>CERF funding is based on an agreed proposal, including specific planned outcomes and outputs.</narrative></condition></conditions></iati-activity>
+<iati-activity xmlns:usg="https://foreignassistance.gov" default-currency="USD" hierarchy="1" last-updated-datetime="2026-10-02T06:43:22-04:00" xml:lang="en">
+    <iati-identifier>US-GOV-11-SLMAQM18GR2274</iati-identifier>
+    <reporting-org ref="US-GOV-11" type="10">
+      <narrative>Department of State</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="en">Pakistan CTF Community Project</narrative>
+    </title>
+    <description type="1">
+      <narrative xml:lang="en">Individiualland Trust will work with the Government of Pakistan to create a media campaign about actions the Government is taking to address CTF.</narrative>
+    </description>
+    <participating-org ref="2" role="1" type="10">
+      <narrative>Department of State</narrative>
+    </participating-org>
+    <participating-org ref="US-GOV-11" role="2" type="10">
+      <narrative>Department of State</narrative>
+    </participating-org>
+    <participating-org ref="US-GOV-11" role="3" type="10">
+      <narrative>Department of State</narrative>
+    </participating-org>
+    <participating-org ref="" role="4" type="10">
+      <narrative>Enterprise - United States Redacted</narrative>
+    </participating-org>
+    <activity-status code="3"/>
+    <activity-date iso-date="2020-10-01" type="1">
+      <narrative>Date unavailable. Calculated start date is the earliest transaction date</narrative>
+    </activity-date>
+    <activity-date iso-date="2020-10-01" type="2"/>
+    <activity-date iso-date="2022-02-10" type="3"/>
+    <activity-date iso-date="2022-02-10" type="4"/>
+    <contact-info type="1">
+      <organisation>
+        <narrative>Department of State</narrative>
+      </organisation>
+      <person-name>
+        <narrative>REDACTED</narrative>
+      </person-name>
+      <telephone>REDACTED</telephone>
+      <email>REDACTED</email>
+      <website/>
+      <mailing-address>
+        <narrative>2201 C St. NW, Washington, DC 20520</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="5"/>
+    <collaboration-type code="1"/>
+    <default-flow-type code="50"/>
+    <default-finance-type code="110"/>
+    <default-aid-type code="D02"/>
+    <default-tied-status code="4"/>
+    <transaction ref="85DCF0C9A19B">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2020-12-07"/>
+      <value value-date="2020-12-07">58668</value>
+      <receiver-org type="70" ref="XM-DAC-61000">
+        <narrative>Enterprise - United States Redacted</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="1" vocabulary="99">
+        <narrative>Counter-Terrorism</narrative>
+      </sector>
+      <sector code="15130" vocabulary="1">
+        <narrative>Legal and judicial development</narrative>
+      </sector>
+      <recipient-country code="PK"/>
+      <usg:treasury-account code="11x1075">Nonproliferation, Anti-Terrorism, Demining and Related Programs
+        <usg:fiscal-funding-year begin="2025" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="6AD09EE637B9">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2021-02-02"/>
+      <value value-date="2021-02-02">58668</value>
+      <receiver-org type="70" ref="XM-DAC-61000">
+        <narrative>Enterprise - United States Redacted</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="1" vocabulary="99">
+        <narrative>Counter-Terrorism</narrative>
+      </sector>
+      <sector code="15130" vocabulary="1">
+        <narrative>Legal and judicial development</narrative>
+      </sector>
+      <recipient-country code="PK"/>
+      <usg:treasury-account code="11x1075">Nonproliferation, Anti-Terrorism, Demining and Related Programs
+        <usg:fiscal-funding-year begin="2025" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="107B67B636D8">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2021-04-12"/>
+      <value value-date="2021-04-12">58668</value>
+      <receiver-org type="70" ref="XM-DAC-61000">
+        <narrative>Enterprise - United States Redacted</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="1" vocabulary="99">
+        <narrative>Counter-Terrorism</narrative>
+      </sector>
+      <sector code="15130" vocabulary="1">
+        <narrative>Legal and judicial development</narrative>
+      </sector>
+      <recipient-country code="PK"/>
+      <usg:treasury-account code="11x1075">Nonproliferation, Anti-Terrorism, Demining and Related Programs
+        <usg:fiscal-funding-year begin="2025" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="DD5FB303FD11">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2021-06-21"/>
+      <value value-date="2021-06-21">58688</value>
+      <receiver-org type="70" ref="XM-DAC-61000">
+        <narrative>Enterprise - United States Redacted</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="1" vocabulary="99">
+        <narrative>Counter-Terrorism</narrative>
+      </sector>
+      <sector code="15130" vocabulary="1">
+        <narrative>Legal and judicial development</narrative>
+      </sector>
+      <recipient-country code="PK"/>
+      <usg:treasury-account code="11x1075">Nonproliferation, Anti-Terrorism, Demining and Related Programs
+        <usg:fiscal-funding-year begin="2025" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="A542C6C44BF6">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2021-11-23"/>
+      <value value-date="2021-11-23">69934</value>
+      <receiver-org type="70" ref="XM-DAC-61000">
+        <narrative>Enterprise - United States Redacted</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="1" vocabulary="99">
+        <narrative>Counter-Terrorism</narrative>
+      </sector>
+      <sector code="15130" vocabulary="1">
+        <narrative>Legal and judicial development</narrative>
+      </sector>
+      <recipient-country code="PK"/>
+      <usg:treasury-account code="11x1075">Nonproliferation, Anti-Terrorism, Demining and Related Programs
+        <usg:fiscal-funding-year begin="2025" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="96812CEBB247">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2022-02-10"/>
+      <value value-date="2022-02-10">25052</value>
+      <receiver-org type="70" ref="XM-DAC-61000">
+        <narrative>Enterprise - United States Redacted</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="1" vocabulary="99">
+        <narrative>Counter-Terrorism</narrative>
+      </sector>
+      <sector code="15130" vocabulary="1">
+        <narrative>Legal and judicial development</narrative>
+      </sector>
+      <recipient-country code="PK"/>
+      <usg:treasury-account code="11x1075">Nonproliferation, Anti-Terrorism, Demining and Related Programs
+        <usg:fiscal-funding-year begin="2025" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="8B108F698D52">
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2023-03-09"/>
+      <value value-date="2023-03-09">-41889</value>
+      <receiver-org type="70" ref="XM-DAC-61000">
+        <narrative>Enterprise - United States Redacted</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="1" vocabulary="99">
+        <narrative>Counter-Terrorism</narrative>
+      </sector>
+      <sector code="15130" vocabulary="1">
+        <narrative>Legal and judicial development</narrative>
+      </sector>
+      <recipient-country code="PK"/>
+      <usg:treasury-account code="11x1075">Nonproliferation, Anti-Terrorism, Demining and Related Programs
+        <usg:fiscal-funding-year begin="2025" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <conditions attached="0"/>
+    <usg:tec1/>
+  </iati-activity>
+<iati-activity xml:lang="en" default-currency="GBP" hierarchy="2"><iati-identifier>GB-1-200697-101</iati-identifier><reporting-org ref="GB-GOV-1" type="10"><narrative>UK - Foreign, Commonwealth Development Office (FCDO)</narrative></reporting-org><title><narrative>Interim Support to Education Sector in Khyber PUKHTUNKHWA Ph-II Budget Support 2010/11</narrative></title><description type="1"><narrative>This activity Interim Support to Education Sector in Khyber PUKHTUNKHWA Ph-II Budget Support 2010/11 is a component of Interim Support to Education in Khyber Pakhtunkhwa Province Pakistan reported by FCDO with a funding type of 108 - Non-budget support financial aid and a budget of £7,930,000. It works in the following sector(s): Upper Secondary Education (modified and includes data from 11322), Primary education.</narrative></description><participating-org ref="GB-GOV-1" type="10" role="1"><narrative>Foreign, Commonwealth and Development Office (FCDO)</narrative></participating-org><participating-org ref="GB-GOV-1" type="10" role="2"><narrative>Foreign, Commonwealth and Development Office (FCDO)</narrative></participating-org><participating-org ref="GB-COH-03259922" type="70" role="4"><narrative>Crown Agents Limited</narrative></participating-org><other-identifier type="B1" ref="GB-1"><owner-org ref="GB-GOV-1"><narrative>UK - Foreign, Commonwealth Development Office (FCDO)</narrative></owner-org></other-identifier><activity-status code="4"/><activity-date type="1" iso-date="2010-06-15"/><activity-date type="2" iso-date="2009-06-16"/><activity-date type="3" iso-date="2012-02-15"/><activity-date type="4" iso-date="2013-08-31"/><contact-info type="1"><organisation><narrative>UK - Foreign, Commonwealth Development Office (FCDO)</narrative></organisation><telephone>REDACTED</telephone><email>REDACTED</email><mailing-address><narrative>Public Enquiry Point, Abercrombie House, Eaglesham Road, East Kilbride, Glasgow G75 8EA</narrative></mailing-address></contact-info><activity-scope code="4"/><recipient-country code="PK" percentage="100.00"/><sector vocabulary="1" vocabulary-uri="http://reference.iatistandard.org/codelists/Sector/" code="11320" percentage="70.00"><narrative>Upper Secondary Education (modified and includes data from 11322)</narrative></sector><sector vocabulary="1" vocabulary-uri="http://reference.iatistandard.org/codelists/Sector/" code="11220" percentage="30.00"><narrative>Primary education</narrative></sector><country-budget-items vocabulary="1"><budget-item code="11320" percentage="70"><description><narrative>Upper Secondary Education (modified and includes data from 11322)</narrative></description></budget-item><budget-item code="11220" percentage="30"><description><narrative>Primary education</narrative></description></budget-item></country-budget-items><collaboration-type code="1"/><default-flow-type code="10"/><default-finance-type code="110"/><default-aid-type code="C01"/><default-tied-status code="5"/><budget type="1"><period-start iso-date="2010-04-01"/><period-end iso-date="2010-06-30"/><value value-date="2010-06-15" currency="GBP">7930000</value></budget><budget type="1"><period-start iso-date="2010-07-01"/><period-end iso-date="2010-09-30"/><value value-date="2010-06-15" currency="GBP">0</value></budget><budget type="1"><period-start iso-date="2011-01-01"/><period-end iso-date="2011-03-31"/><value value-date="2010-06-15" currency="GBP">0</value></budget><transaction><transaction-type code="2"/><transaction-date iso-date="2010-09-06"/><value currency="GBP" value-date="2010-09-06">7930000.00</value><description><narrative>This is an outgoing commitment to Crown Agents Limited of £7930000.00.</narrative></description><provider-org ref="GB-GOV-1"><narrative>Foreign, Commonwealth and Development Office (FCDO)</narrative></provider-org><receiver-org ref="GB-COH-03259922"><narrative>Crown Agents Limited</narrative></receiver-org></transaction><transaction ref="4020959"><transaction-type code="3"/><transaction-date iso-date="2010-09-28"/><value currency="GBP" value-date="2010-09-28">4130000.00</value><description><narrative>Aid to partner government</narrative></description><provider-org ref="GB-GOV-1"><narrative>Foreign, Commonwealth and Development Office (FCDO)</narrative></provider-org><receiver-org ref="GB-COH-03259922"><narrative>Crown Agents Limited</narrative></receiver-org></transaction><transaction ref="4227692"><transaction-type code="3"/><transaction-date iso-date="2011-03-28"/><value currency="GBP" value-date="2011-03-28">3800000.00</value><description><narrative>Aid to partner government</narrative></description><provider-org ref="GB-GOV-1"><narrative>Foreign, Commonwealth and Development Office (FCDO)</narrative></provider-org><receiver-org ref="GB-COH-03259922"><narrative>Crown Agents Limited</narrative></receiver-org></transaction><related-activity ref="GB-1-200697" type="1"/><related-activity ref="GB-1-200697-102" type="3"/></iati-activity>
+<iati-activity last-updated-datetime="2026-12-03T06:35:57+02:00" xml:lang="en" default-currency="SEK" humanitarian="1" hierarchy="2">
+    <iati-identifier>SE-0-SE-6-52040492-5204049202-H</iati-identifier>
+    <reporting-org ref="SE-0" type="10" secondary-reporter="0">
+      <narrative>Sweden</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="sv">Islamic Relief Sverige 2014- 2016</narrative>
+      <narrative>Islamic Relief Sweden 2014- 2016 - Islamic Relief ISK review 2016</narrative>
+    </title>
+    <description type="1">
+      <narrative>Save life, alleviate suffering and maintain human dignity</narrative>
+      <narrative xml:lang="sv">Detta beslut avser ett kompletterande insatsbeslut för fortsatt stöd till Islamic Relief Sveriges globala humanitära program 2014-2016. Beslut fattas i enlighet med insatshanteringsregeln 3.11.3 "Kompletterande insatsbeslut". 
+
+Fortsatt stöd till programmet enligt Islamic Reliefs tilläggsansökan för det tredje året bedöms relevant i enlighet med Strategi för humanitärt bistånd genom Sida 2014-2016, förlängd till 31 december 2016 enligt gällande regleringsbrev för Sida 2016. 
+
+De föreslagna landprojekten bedöms svara mot identifierade humanitära behov enligt analyser i Sidas process för allokering av humanitära medel till pågående stora humanitära kriser.  Projekt i sju länder föreslås finansieras med SEK 55 000 000 i enlighet med följande fördelning: 
+ 
+1. Mali, SEK  3 000 000
+2. Niger, SEK 4 000 000
+3. Pakistan, SEK 4 000 000
+4. Gaza, SEK 10 000 000
+5. Yemen, SEK 10 000 000
+6. Irak, SEK 4 000 000
+7. Syrien, SEK 20 000 000  
+
+Därtill förslås att Sida ger fortsatt stöd till insatser för metodutveckling för att stärka Islamic Reliefs arbete med jämställdhet och skydd av barn samt kapacitetsstärkande stöd för att stärka uppföljning av insatser med fokus på uppföljning i fält enligt följande:  
+
+8. Metodstöd för jämställdhet och skydd av barn, SEK 1 500 000
+9. Kapacitetsstärkande stöd för uppföljning, SEK 500 000
+
+(Genom beslut 2014-002131 och 2016-000966  har dessutom medel för snabba och korta insatser vid hastigt uppkomna kriser och akuta försämringar av pågående kriser (Rapid Response Mechanism, RRM), beviljats. Dessa uppgår för 2016-2017 till SEK 25 000 000 och har redan utbetalts.) 
+
+Totalt föreslås att Sida med detta beslut finansierar verksamheten presenterad i tilläggsansökan från Islamic Relief Sverige med SEK 57 000 000. 
+
+Det förslås att det görs ett fjärde tillägg  till avtal mellan Sida och Islamic Relief Sverige om stöd till Islamic Relief Sveriges globala humanitära program 2014-2017 baserat på ansökan från Islamic Relief Sverige daterad 21 mars 2016.  
+
+Vidare föreslås att samtliga återstående medel för det tredje året inom avtalet utbetalas i början av 2016 för att på bästa sätt möjliggöra planering och genomförande av humanitära insatser utan fördröjning. Ett avsteg från Sidas vanliga rutiner om uppdelade betalningar bedöms motiverat.
+
+Bedömningspromemorian har skrivits på engelska med anledning av att engelskspråkig personal i fält är delaktig i beredning och uppföljning av insatsen, i enlighet med Generaldirektörens beslut om Sidas språkvalsmatris med tillämpningsanvisningar från den 1 mars 2013.</narrative>
+    </description>
+    <participating-org ref="SE-0" type="10" role="1" crs-channel-code="11001">
+      <narrative>Sweden</narrative>
+    </participating-org>
+    <participating-org ref="GB-CHC-328158" type="21" role="2" crs-channel-code="21000">
+      <narrative>Islamic Relief</narrative>
+    </participating-org>
+    <participating-org ref="SE-6" type="10" role="3" crs-channel-code="11001">
+      <narrative>Swedish International Development Cooperation Agency</narrative>
+    </participating-org>
+    <participating-org ref="SE-ON-556053-5873" type="90" role="4" crs-channel-code="90000">
+      <narrative>Ernst &amp; Young</narrative>
+    </participating-org>
+    <activity-status code="4"/>
+    <activity-date type="4" iso-date="2018-03-30"/>
+    <activity-date type="2" iso-date="2014-06-01"/>
+    <activity-date type="3" iso-date="2018-03-30"/>
+    <activity-date type="1" iso-date="2014-06-01"/>
+    <activity-scope code="2"/>
+    <policy-marker code="1" vocabulary="1" significance="0">
+      <narrative>Gender Equality</narrative>
+    </policy-marker>
+    <policy-marker code="2" vocabulary="1" significance="0">
+      <narrative>Aid to Environment</narrative>
+    </policy-marker>
+    <policy-marker code="4" vocabulary="1" significance="0">
+      <narrative>Trade Development</narrative>
+    </policy-marker>
+    <policy-marker code="5" vocabulary="1" significance="0">
+      <narrative>Aid Targeting the Objectives of the Convention on Biological Diversity</narrative>
+    </policy-marker>
+    <policy-marker code="6" vocabulary="1" significance="0">
+      <narrative>Aid Targeting the Objectives of the Framework Convention on Climate Change - Mitigation</narrative>
+    </policy-marker>
+    <policy-marker code="7" vocabulary="1" significance="0">
+      <narrative>Aid Targeting the Objectives of the Framework Convention on Climate Change - Adaptation</narrative>
+    </policy-marker>
+    <policy-marker code="8" vocabulary="1" significance="0">
+      <narrative>Aid Targeting the Objectives of the Convention to Combat Desertification</narrative>
+    </policy-marker>
+    <collaboration-type code="1"/>
+    <default-finance-type code="110"/>
+    <default-aid-type code="C01"/>
+    <default-tied-status code="5"/>
+    <budget>
+      <period-start iso-date="2016-01-01"/>
+      <period-end iso-date="2016-12-28"/>
+      <value value-date="2016-01-01">224800</value>
+    </budget>
+    <planned-disbursement>
+      <period-start iso-date="2016-01-01"/>
+      <period-end iso-date="2016-12-28"/>
+      <value value-date="2016-10-01">224800</value>
+    </planned-disbursement>
+    <capital-spend percentage="0"/>
+    <transaction>
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2014-06-01"/>
+      <value value-date="2014-06-01">224800</value>
+      <receiver-org ref="XM-DAC-90000" type="90">
+        <narrative>Ernst &amp; Young</narrative>
+      </receiver-org>
+      <sector vocabulary="2" code="720"/>
+      <sector vocabulary="1" code="72010"/>
+      <recipient-region code="998"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2016-11-28"/>
+      <value value-date="2016-11-28">224685</value>
+      <receiver-org ref="XM-DAC-90000" type="90">
+        <narrative>Ernst &amp; Young</narrative>
+      </receiver-org>
+      <sector vocabulary="2" code="720"/>
+      <sector vocabulary="1" code="72010"/>
+      <recipient-region code="998"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2016-12-28"/>
+      <value value-date="2016-12-28">115</value>
+      <receiver-org ref="XM-DAC-90000" type="90">
+        <narrative>Ernst &amp; Young</narrative>
+      </receiver-org>
+      <sector vocabulary="2" code="720"/>
+      <sector vocabulary="1" code="72010"/>
+      <recipient-region code="998"/>
+    </transaction>
+    <related-activity ref="SE-0-SE-6-52040492" type="1"/>
+    <related-activity ref="SE-0-SE-6-52040492-5204049201-H" type="3"/>
+    <related-activity ref="SE-0-SE-6-52040492-5204049203-H" type="3"/>
+  </iati-activity>
+<iati-activity default-currency="EUR" hierarchy="1" xml:lang="de" last-updated-datetime="2026-11-24T00:00:00+01:00">
+    <iati-identifier>DE-1-202510212</iati-identifier>
+    <reporting-org ref="DE-1" secondary-reporter="0" type="10">
+      <narrative xml:lang="de">Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)</narrative>
+      <narrative xml:lang="en">Federal Ministry for Economic Cooperation and Development (BMZ)</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="en">CBAP between VdU and GPP</narrative>
+      <narrative xml:lang="de">KVP zw. VdU und GPP</narrative>
+    </title>
+    <description type="1">
+      <narrative xml:lang="en">Chamber and Business Association Partnership between the Association of Women Entrepreneurs in Germany (VdU) and Global Project Partners (GPP), as well as women?s business associations in Kenya, Nigeria, and Pakistan</narrative>
+      <narrative xml:lang="de">Kammer- und Verbandspartnerschaft zwischen dem Verband der Unternehmerinnen in Deutschland e.V. (VdU) und Global Project Partners (GPP) sowie Unternehmerinnenverbänden in Kenia, Nigeria und Pakistan</narrative>
+    </description>
+    <description type="2">
+      <narrative xml:lang="en">Chamber and Business Association Partnership between the Association of Women Entrepreneurs in Germany (VdU) and Global Project Partners (GPP), as well as women?s business associations in Kenya, Nigeria, and Pakistan</narrative>
+      <narrative xml:lang="de">Kammer- und Verbandspartnerschaft zwischen dem Verband der Unternehmerinnen in Deutschland e.V. (VdU) und Global Project Partners (GPP) sowie Unternehmerinnenverbänden in Kenia, Nigeria und Pakistan</narrative>
+    </description>
+    <participating-org ref="DE-1" role="1" type="10">
+      <narrative xml:lang="de">Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)</narrative>
+      <narrative xml:lang="en">Federal Ministry for Economic Cooperation and Development (BMZ)</narrative>
+    </participating-org>
+    <participating-org role="2" type="22">
+      <narrative xml:lang="de">SEQUA - Stiftung für wirtschaftliche Entwicklung und berufliche Qualifizierung</narrative>
+    </participating-org>
+    <participating-org role="3" type="22">
+      <narrative xml:lang="de">SEQUA - Stiftung für wirtschaftliche Entwicklung und berufliche Qualifizierung</narrative>
+    </participating-org>
+    <other-identifier ref="202510212" type="A1">
+      <owner-org ref="DE-1">
+        <narrative xml:lang="de">Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)</narrative>
+        <narrative xml:lang="en">Federal Ministry for Economic Cooperation and Development</narrative>
+      </owner-org>
+    </other-identifier>
+    <activity-status code="2"/>
+    <activity-date iso-date="2025-12-15" type="1"/>
+    <activity-date iso-date="2025-12-23" type="2"/>
+    <activity-date iso-date="2028-12-14" type="3"/>
+    <contact-info type="1">
+      <organisation>
+        <narrative>Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)</narrative>
+      </organisation>
+      <email>REDACTED</email>
+      <website>http://www.bmz.de</website>
+      <mailing-address>
+        <narrative>Dahlmannstraße 4, 53113 Bonn, Deutschland</narrative>
+      </mailing-address>
+    </contact-info>
+    <recipient-region code="998" percentage="100" vocabulary="1">
+      <narrative>Keiner Förderregion zugeordnet</narrative>
+    </recipient-region>
+    <sector code="25030" percentage="100.00" vocabulary="1"/>
+    <tag code="8" vocabulary="2"/>
+    <tag code="9" vocabulary="2"/>
+    <policy-marker code="11" significance="0" vocabulary="1"/>
+    <default-flow-type code="10"/>
+    <default-finance-type code="110"/>
+    <default-aid-type code="C01"/>
+    <default-tied-status code="3"/>
+    <transaction>
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2025-12-08"/>
+      <value value-date="2025-12-08">976500.00</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4"/>
+      <transaction-date iso-date="2025-12-31"/>
+      <value value-date="2025-12-31">160000.00</value>
+    </transaction>
+    <transaction>
+      <transaction-type code="4"/>
+      <transaction-date iso-date="2026-11-24"/>
+      <value value-date="2026-11-24">77000.00</value>
+    </transaction>
+    <conditions attached="1">
+      <condition type="1">
+        <narrative xml:lang="de">0</narrative>
+      </condition>
+    </conditions>
+  </iati-activity>
+<iati-activity xmlns:usg="https://explorer.usaid.gov" default-currency="USD" hierarchy="1" last-updated-datetime="2026-11-12T14:55:50.066Z" xml:lang="en">
+    <iati-identifier>US-GOV-1-720201351290</iati-identifier>
+    <reporting-org ref="US-GOV-1" type="10">
+      <narrative>U.S. Agency for International Development</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="en">USAID Miscellaneous Goods, Services, and Operations Maintanence</narrative>
+      <narrative xml:lang="es">Mantenimiento de operaciones, servicios y bienes diversos de USAID</narrative>
+      <narrative xml:lang="es">Mantenimiento de operaciones, servicios y bienes diversos de USAID</narrative>
+    </title>
+    <description>
+      <narrative xml:lang="en">Administrative costs and operating expenses of USAID contributing to Miscellaneous Goods, Services, and Operations Maintanence.</narrative>
+      <narrative xml:lang="es">Costos administrativos y gastos operativos de USAID que contribuyen al mantenimiento de bienes, servicios y operaciones varios.</narrative>
+      <narrative xml:lang="es">Costos administrativos y gastos operativos de USAID que contribuyen al mantenimiento de bienes, servicios y operaciones varios.</narrative>
+    </description>
+    <participating-org ref="US-GOV-1" role="1" type="10">
+      <narrative>U.S. Agency for International Development</narrative>
+    </participating-org>
+    <participating-org ref="US-GOV-1" role="2" type="10">
+      <narrative>U.S. Agency for International Development</narrative>
+    </participating-org>
+    <participating-org ref="US-GOV-1" role="3" type="10">
+      <narrative>U.S. Agency for International Development</narrative>
+    </participating-org>
+    <participating-org ref="" role="4" type="70">
+      <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+    </participating-org>
+    <activity-status code="3"/>
+    <activity-date iso-date="2012-10-01" type="1"/>
+    <activity-date iso-date="2012-10-01" type="2"/>
+    <activity-date iso-date="2013-09-30" type="3"/>
+    <activity-date iso-date="2013-09-30" type="4"/>
+    <contact-info type="1">
+      <organisation>
+        <narrative>U.S. Agency for International Development</narrative>
+      </organisation>
+      <person-name>
+        <narrative>REDACTED</narrative>
+      </person-name>
+      <telephone>REDACTED</telephone>
+      <email>REDACTED</email>
+      <website>https://www.usaid.gov/pakistan</website>
+      <mailing-address>
+        <narrative>1300 Pennsylvania Ave NW, Washington DC 20004</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="4"/>
+    <collaboration-type code="1"/>
+    <default-flow-type code="10"/>
+    <default-finance-type code="110"/>
+    <default-aid-type code="G01"/>
+    <default-tied-status code="4"/>
+    <transaction ref="5A7F9A83B8D4">
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2012-12-31"/>
+      <value value-date="2012-12-31">-19351.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="PK"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1000">Operating Expenses of USAID</usg:main-account>
+        <usg:fiscal-funding-year begin="2009" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="A6ADD79BADD0">
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2013-03-31"/>
+      <value value-date="2013-03-31">-1205.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="DO"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1000">Operating Expenses of USAID</usg:main-account>
+        <usg:fiscal-funding-year begin="2010" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="423C0CD7D0E4">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2013-03-31"/>
+      <value value-date="2013-03-31">154392.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="ZM"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1000">Operating Expenses of USAID</usg:main-account>
+        <usg:fiscal-funding-year begin="2012" end="2026"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="358C01648C06">
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2013-09-30"/>
+      <value value-date="2013-09-30">383.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="SV"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1000">Operating Expenses of USAID</usg:main-account>
+        <usg:fiscal-funding-year begin="2013" end="2014"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="FEE28AB07834">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2013-03-31"/>
+      <value value-date="2013-03-31">9079.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="ZM"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1021">Development Assistance</usg:main-account>
+        <usg:fiscal-funding-year begin="2009" end="2010"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="D8B1597CE36D">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2013-06-30"/>
+      <value value-date="2013-06-30">20147.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="ZM"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1021">Development Assistance</usg:main-account>
+        <usg:fiscal-funding-year begin="2009" end="2010"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="1722A980369E">
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2013-09-30"/>
+      <value value-date="2013-09-30">-4089.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="ZM"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1021">Development Assistance</usg:main-account>
+        <usg:fiscal-funding-year begin="2009" end="2010"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="1722A980369E">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2013-09-30"/>
+      <value value-date="2013-09-30">6026.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="ZM"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1021">Development Assistance</usg:main-account>
+        <usg:fiscal-funding-year begin="2009" end="2010"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="8AD523788A4A">
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2013-09-30"/>
+      <value value-date="2013-09-30">-9222.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="KE"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1021">Development Assistance</usg:main-account>
+        <usg:fiscal-funding-year begin="2010" end="2011"/>
+      </usg:treasury-account>
+    </transaction>
+    <transaction ref="43DFB4E601AC">
+      <transaction-type code="3"/>
+      <transaction-date iso-date="2013-03-31"/>
+      <value value-date="2013-03-31">3388.00</value>
+      <receiver-org type="70">
+        <narrative>Drexel Heritage Furniture Industries Inc.</narrative>
+      </receiver-org>
+      <disbursement-channel code="2"/>
+      <sector code="91010" vocabulary="1">
+        <narrative>Operating Expenses</narrative>
+      </sector>
+      <sector code="8001" vocabulary="99">
+        <narrative>Direct Administrative Costs</narrative>
+      </sector>
+      <recipient-country code="ZM"/>
+      <usg:treasury-account>
+        <usg:regular-account code="72"/>
+        <usg:main-account code="1021">Development Assistance</usg:main-account>
+        <usg:fiscal-funding-year begin="2010" end="2011"/>
+      </usg:treasury-account>
+    </transaction>
+    <conditions attached="0"/>
+    <usg:mechanism-signing-date iso-date="2025-10-01"/>
+    <usg:tec1>
+      <narrative/>
+    </usg:tec1>
+    <usg:state-location>
+      <narrative>Pakistan</narrative>
+    </usg:state-location>
+  </iati-activity>
+<iati-activity xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" last-updated-datetime="2026-11-17T15:40:42.7163534Z" xml:lang="en" default-currency="USD">
+    <iati-identifier>XM-DAC-928-KM-2024-25-02.002.AF01.COM04</iati-identifier>
+    <reporting-org ref="XM-DAC-928" type="40">
+      <narrative xml:lang="en">World Health Organization</narrative>
+    </reporting-org>
+    <title>
+      <narrative xml:lang="en">Polio eradication plans implemented in partnership with the Global Polio Eradication Initiative</narrative>
+    </title>
+    <description type="1">
+      <narrative xml:lang="en">The Secretariat will step up its leadership by:
+focusing on the critical path to achieving and sustaining zero by fully implementing the GPEI strategy 2022-2026: delivering on a promise to top transmission of wild and circulating vaccine-derived polioviruses by end-2023 and certify eradication by no later than the end of 2026. Continue to assign highest priority and focus attention and resources on the reducing number of geographical sources of polio transmission; and
+guiding and overseeing the strategy implementation, with the Director-General of WHO as a member of the Polio Oversight Board. Rotary International chairs the GPEI Financial Accountability Committee, the WHO Director of Polio Eradication chairs the GPEI Strategy Committee, and a donor representative is a member of the Board and each Committee.
+
+The Secretariat will support countries to:
+implement the Global polio surveillance action plan 2022?2024;
+interrupt wild poliovirus transmission in Afghanistan and Pakistan;
+interrupt circulating vaccine-derived poliovirus type 2 (cVDPV2) transmission in the consequential geographies;
+effective and efficient surveillance and immunization response to stop poliovirus outbreaks wherever they occur;
+introduce and deliver novel oral polio vaccines under emergency use listings;
+implement effective vaccine stockpile management;
+implement the Global containment action plan 2022-2024;
+effectively manage prevention and responding to sexual exploitation, abuse and harassment risks;
+mainstream gender equality in programme management and operations;
+implement the Immunization agenda 2030 focused on zero dose;
+implement the health emergency preparedness, response and resilience plan;
+effectively mobilize and efficiently utilize financial resources; and
+assist with findings and recommendations of the IHR Emergency Committee, the Containment Advisory Group, global and regional commissions for certification, the Polio Research Committee, the Strategic Advisory Group of Experts on Vaccines and Immunization, the GPEI Independent Monitoring Board, and GPEI technical advisory group(s).</narrative>
+    </description>
+    <description type="2">
+      <narrative xml:lang="en">Epidemics and pandemics prevented</narrative>
+    </description>
+    <participating-org ref="" type="70" role="1">
+      <narrative xml:lang="en">GAVI Alliance</narrative>
+    </participating-org>
+    <participating-org ref="XM-DAC-928" type="40" role="2">
+      <narrative xml:lang="en">World Health Organization</narrative>
+    </participating-org>
+    <participating-org ref="XM-DAC-928" type="40" role="4">
+      <narrative xml:lang="en">World Health Organization</narrative>
+    </participating-org>
+    <activity-status code="4"/>
+    <activity-date type="1" iso-date="2024-01-01">
+      <narrative xml:lang="en">1/1/2024 12:00:00 AM</narrative>
+    </activity-date>
+    <activity-date type="3" iso-date="2025-12-31">
+      <narrative xml:lang="en">12/31/2025 12:00:00 AM</narrative>
+    </activity-date>
+    <activity-date type="2" iso-date="2024-01-01">
+      <narrative xml:lang="en">1/1/2024 12:00:00 AM</narrative>
+    </activity-date>
+    <activity-date type="4" iso-date="2025-12-31">
+      <narrative xml:lang="en">12/31/2025 12:00:00 AM</narrative>
+    </activity-date>
+    <contact-info>
+      <organisation>
+        <narrative xml:lang="en">Africa Regional Office</narrative>
+      </organisation>
+      <telephone>REDACTED</telephone>
+      <email>REDACTED</email>
+      <website>http://www.afro.who.int/</website>
+      <mailing-address>
+        <narrative xml:lang="en">Cit? du Djou?, P.O.Box 06 Brazzaville, Republic of Congo</narrative>
+      </mailing-address>
+    </contact-info>
+    <activity-scope code="4"/>
+    <recipient-country code="KM" percentage="100">
+      <narrative xml:lang="en">Comoros</narrative>
+    </recipient-country>
+    <location ref="">
+      <name>
+        <narrative xml:lang="en">Moroni</narrative>
+      </name>
+      <description>
+        <narrative xml:lang="en">Moroni</narrative>
+      </description>
+      <point srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
+        <pos>-11.717216 43.247315</pos>
+      </point>
+    </location>
+    <sector vocabulary="1" code="12110" percentage="15.0000000000"/>
+    <sector vocabulary="1" code="12250" percentage="75.0000000000"/>
+    <sector vocabulary="1" code="13010" percentage="10.0000000000"/>
+    <tag code="3.8" vocabulary="3"/>
+    <country-budget-items vocabulary="1">
+      <budget-item code="5.1.1" percentage="100">
+        <description>
+          <narrative xml:lang="en">Health - policy, planning and administration</narrative>
+        </description>
+      </budget-item>
+    </country-budget-items>
+    <collaboration-type code="4"/>
+    <default-flow-type code="10"/>
+    <default-finance-type code="110"/>
+    <default-aid-type code="B03" vocabulary="1"/>
+    <default-tied-status code="5"/>
+    <budget type="1" status="2">
+      <period-start iso-date="2024-01-01"/>
+      <period-end iso-date="2024-03-31"/>
+      <value currency="USD" value-date="2024-01-01">11502.6250000000</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2024-04-01"/>
+      <period-end iso-date="2024-06-30"/>
+      <value currency="USD" value-date="2024-04-01">11502.6250000000</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2024-07-01"/>
+      <period-end iso-date="2024-09-30"/>
+      <value currency="USD" value-date="2024-07-01">11502.6250000000</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2024-10-01"/>
+      <period-end iso-date="2024-12-31"/>
+      <value currency="USD" value-date="2024-10-01">11502.6250000000</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2025-01-01"/>
+      <period-end iso-date="2025-03-31"/>
+      <value currency="USD" value-date="2025-01-01">11502.6250000000</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2025-04-01"/>
+      <period-end iso-date="2025-06-30"/>
+      <value currency="USD" value-date="2025-04-01">11502.6250000000</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2025-07-01"/>
+      <period-end iso-date="2025-09-30"/>
+      <value currency="USD" value-date="2025-07-01">11502.6250000000</value>
+    </budget>
+    <budget type="1" status="2">
+      <period-start iso-date="2025-10-01"/>
+      <period-end iso-date="2025-12-31"/>
+      <value currency="USD" value-date="2025-10-01">11502.6250000000</value>
+    </budget>
+    <capital-spend percentage="0"/>
+    <transaction>
+      <transaction-type code="2"/>
+      <transaction-date iso-date="2024-01-01"/>
+      <value currency="USD" value-date="2024-01-01">92021.0000000000</value>
+      <provider-org ref="XM-DAC-928" type="40">
+        <narrative xml:lang="en">World Health Organization</narrative>
+      </provider-org>
+      <receiver-org ref="XM-DAC-928" type="40">
+        <narrative xml:lang="en">World Health Organization</narrative>
+      </receiver-org>
+    </transaction>
+    <transaction>
+      <transaction-type code="11"/>
+      <transaction-date iso-date="2024-01-01"/>
+      <value currency="USD" value-date="2024-01-01">1580.0000</value>
+      <provider-org>
+        <narrative xml:lang="en">GAVI Alliance</narrative>
+      </provider-org>
+      <receiver-org ref="XM-DAC-928" type="40">
+        <narrative xml:lang="en">World Health Organization</narrative>
+      </receiver-org>
+      <flow-type code="30"/>
+      <aid-type code="3" vocabulary="2"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="4"/>
+      <transaction-date iso-date="2024-07-16"/>
+      <value currency="USD" value-date="2024-07-16">784.0000</value>
+      <description>
+        <narrative xml:lang="en">Travel</narrative>
+      </description>
+      <provider-org ref="XM-DAC-928" type="40">
+        <narrative xml:lang="en">World Health Organization</narrative>
+      </provider-org>
+      <receiver-org ref="XM-DAC-928" type="40">
+        <narrative xml:lang="en">World Health Organization</narrative>
+      </receiver-org>
+      <aid-type code="3" vocabulary="2"/>
+    </transaction>
+    <transaction>
+      <transaction-type code="4"/>
+      <transaction-date iso-date="2024-07-18"/>
+      <value currency="USD" value-date="2024-07-18">796.0000</value>
+      <description>
+        <narrative xml:lang="en">Travel</narrative>
+      </description>
+      <provider-org ref="XM-DAC-928" type="40">
+        <narrative xml:lang="en">World Health Organization</narrative>
+      </provider-org>
+      <receiver-org ref="XM-DAC-928" type="40">
+        <narrative xml:lang="en">World Health Organization</narrative>
+      </receiver-org>
+      <aid-type code="3" vocabulary="2"/>
+    </transaction>
+    <document-link url="http://open.who.int/2024-25/country-programme/COM/02.002" format="text/html">
+      <title>
+        <narrative xml:lang="en">Budget</narrative>
+      </title>
+      <category code="A05"/>
+      <language code="en"/>
+    </document-link>
+    <conditions attached="false"/>
+  </iati-activity>
+<iati-activity default-currency="EUR" hierarchy="2" humanitarian="0" last-updated-datetime="2026-12-03T00:00:00" xml:lang="en"><iati-identifier>NL-KVK-27108436-A-07024-12:TH</iati-identifier><reporting-org ref="NL-KVK-27108436" secondary-reporter="0" type="21"><narrative>Oxfam Novib</narrative></reporting-org><title><narrative>RP TROSA 2.0 - ADPC</narrative></title><description type="1"><narrative>I. Post Inception:
+ADPC inputs are crucial to the success of Outcome 3 and Outcome 4, which are key components of the overall TROSA2 initiative. To ensure the success of these outcomes, it is essential to validate the work plan and budget, and finalizethe monitoring and evaluation (M&lt;(&gt;&amp;&lt;)&gt;E) plan. These steps are critical to measuring the success of the initiative and identifying areas for improvement.
+
+II. Stage 1: Planning and Preparation – Situation Analysis:
+The planning and preparation stage is thefoundation of theinitiative and includes stakeholder engagement, identifying key challenges and opportunities, and developing a strategic plan. Collecting and monitoring data is vital during this stage, as it informs decision-making and helps track progress. Additionally, identifying potential leveraging and partnerships is essential to the success of the initiative.
+
+III. Stage 2: Implementation and Monitoring:
+During the implementation stage, the outputs and strategies identified in the strategic plan are deployed. Monitoring and evaluation are critical during this stage to assess the effectiveness of interventions and identify areas for improvement. Adaptive management is also crucial during this stage to respond to changing conditions and new challenges.
+
+IV. Stage 3: Capacity Building and Knowledge Sharing:
+Capacity building and knowledge sharing are crucial to ensuring the sustainability of the initiative. Training and education opportunities must be conducted to build stakeholders' skills andknowledge related to climate resilience and water management. Knowledge sharing and collaboration foster learning and innovation across basins.
+
+V. Stage 4: Scaling-up beyond the project:
+The initiative's potential for scaling and replication to otherbasins or communities is significant. Identifying replicable strategiesand interventions and developing guidance and resources to support replication is essential. Partnerships and collaborations with other organizations and stakeholders are crucial to support scaling and replication. ADPC in collaboration with OXFAM will try to mobile further resources to continue the uptake of outputs under outcome 3 and 4.</narrative></description><participating-org ref="NL-KVK-27108436" role="2" type="21"><narrative>Oxfam Novib</narrative></participating-org><participating-org ref="NA" role="4" type="80"><narrative>Asian Disaster Preparedness Center</narrative><narrative>Asian Disaster Preparedness Center (ADPC) is an autonomous international organization for cooperation in and implementation of disaster risk reduction and building climate resilience in Asia and the Pacific. It was established in 1986 as a regional disaster preparedness center (DMC) in Asian Institute of Technology (AIT) in Bangkok, Thailand. It has grown its activities over the past three decades and in 2005, ADPC's international Charter was signed by nine founding member countries: Bangladesh, Cambodia, China, India, Nepal, Pakistan, Philippines, Sri Lanka and Thailand. The Charter was put into effect in 2018 through the ratification by all the founding members. As of January 2020, ADPC is operating as an autonomous international organization governed by the Board of Trustees.</narrative></participating-org><participating-org role="1" type="10"><narrative>Swedish Internat. Dev't Coop. Agency (SIDA)</narrative></participating-org><participating-org ref="NL-KVK-27108436" role="3" type="21"><narrative>Oxfam Novib</narrative></participating-org><activity-status code="2"/><activity-date iso-date="2023-05-01" type="1"><narrative>start-planned</narrative></activity-date><activity-date iso-date="2023-05-01" type="2"><narrative>start-actual</narrative></activity-date><activity-date iso-date="2026-12-31" type="3"><narrative>end-planned</narrative></activity-date><contact-info type="1"><organisation><narrative>
+                Oxfam Novib
+              </narrative></organisation><email>REDACTED</email><website>
+              http://www.oxfamnovib.nl
+            </website><mailing-address><narrative>
+                PO box 30919, 2500 GX The Hague, The Netherlands
+              </narrative></mailing-address></contact-info><recipient-country code="TH"><narrative>Thailand</narrative></recipient-country><sector code="3" percentage="100" vocabulary="99" vocabulary-uri="http://www.oxfamnovib.nl"><narrative>The right to life and security</narrative></sector><sector code="15150" percentage="100" vocabulary="1"/><default-flow-type code="30"/><default-finance-type code="110"/><default-aid-type code="C01" vocabulary="1"/><default-tied-status code="5"/><budget type="2"><period-start iso-date="2023-05-01"/><period-end iso-date="2023-12-31"/><value currency="EUR" value-date="2026-12-03">128622 </value></budget><budget type="2"><period-start iso-date="2026-01-01"/><period-end iso-date="2026-12-31"/><value currency="EUR" value-date="2026-12-03">112110 </value></budget><planned-disbursement type="1"><period-start iso-date="2026-03-01"/><period-end iso-date="2026-03-31"/><value currency="EUR" value-date="2026-03-01">33633</value></planned-disbursement><transaction><transaction-type code="1"/><transaction-date iso-date="2023-08-01"/><value value-date="2023-08-01">90035</value><description><narrative>
+                 incoming transaction
+                </narrative></description><provider-org><narrative>Swedish Internat. Dev't Coop. Agency (SIDA)</narrative></provider-org></transaction><transaction><transaction-type code="3"/><transaction-date iso-date="2023-08-01"/><value value-date="2023-08-01">90035</value><description><narrative>Government Sweden TROSA SIDA</narrative></description><receiver-org ref="NA"><narrative>Asian Disaster Preparedness Center</narrative></receiver-org></transaction><transaction><transaction-type code="1"/><transaction-date iso-date="2024-11-01"/><value value-date="2024-11-01">38587</value><description><narrative>
+                 incoming transaction
+                </narrative></description><provider-org><narrative>Swedish Internat. Dev't Coop. Agency (SIDA)</narrative></provider-org></transaction><transaction><transaction-type code="3"/><transaction-date iso-date="2024-11-01"/><value value-date="2024-11-01">38587</value><description><narrative>Government Sweden TROSA SIDA</narrative></description><receiver-org ref="NA"><narrative>Asian Disaster Preparedness Center</narrative></receiver-org></transaction><transaction><transaction-type code="1"/><transaction-date iso-date="2026-08-01"/><value value-date="2026-08-01">78477</value><description><narrative>
+                 incoming transaction
+                </narrative></description><provider-org><narrative>Swedish Internat. Dev't Coop. Agency (SIDA)</narrative></provider-org></transaction><transaction><transaction-type code="3"/><transaction-date iso-date="2026-08-01"/><value value-date="2026-08-01">78477</value><description><narrative>Government Sweden TROSA SIDA</narrative></description><receiver-org ref="NA"><narrative>Asian Disaster Preparedness Center</narrative></receiver-org></transaction><document-link format="application/http" url="https://atlas.oxfamnovib.nl/#/project/A-07024-12:TH"><title><narrative>
+                 Atlas project browser
+              </narrative></title><category code="A12"/><language code="en"/><document-date iso-date="2015-12-11"/></document-link><legacy-data name="profit-centre" value="0000007122"/><legacy-data name="profit-centre-name" value="GREEN: CRC"/><legacy-data name="project" value="A-07024"/><legacy-data name="project-name" value="TROSA II"/><legacy-data name="oxfamnovib-view-type" value="EXT"/><legacy-data name="grant-reference" value="1002663"/><result aggregation-status="1" type="2"><title><narrative>Climate justice activism- Gov policies</narrative></title><description><narrative>Government decision-makers and legislators (local, national and international) adopt credible policies and rules that advance (gendered) climate justice and promote and protect rights relevant to land and natural resources..</narrative></description><indicator ascending="1" measure="1"><title><narrative>9900-1</narrative></title><description><narrative>cases of policy changes adopted by government or legislators (in part) as a result of influencing activities supported</narrative></description><reference code="9900-1" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2023-05-01" value="0" year="2023"/><period><period-start iso-date="2023-05-01"/><period-end iso-date="2026-12-31"/><target value="50"/></period><period><period-start iso-date="2024-04-01"/><period-end iso-date="2025-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-04-01"/><period-end iso-date="2026-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-10-01"/><period-end iso-date="2025-12-31"/><actual value="0"/></period></indicator><indicator ascending="1" measure="1"><title><narrative>9900-2</narrative></title><description><narrative>cases of practice changes adopted by government or legislators (in part) as a result of influencing activities supported</narrative></description><reference code="9900-2" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2023-05-01" value="0" year="2023"/><period><period-start iso-date="2023-05-01"/><period-end iso-date="2026-12-31"/><target value="50"/></period><period><period-start iso-date="2024-04-01"/><period-end iso-date="2025-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-04-01"/><period-end iso-date="2026-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-10-01"/><period-end iso-date="2025-12-31"/><actual value="0"/></period></indicator></result><result aggregation-status="1" type="2"><title><narrative>Climate justice activism- PS policies</narrative></title><description><narrative>Companies (local, national and international) avoid doing harm and/or adopt credible policies and practices that advance (gendered) climate justice and promote and protect rights relevant to land and natural resources.</narrative></description><indicator ascending="1" measure="1"><title><narrative>9910-1</narrative></title><description><narrative>cases of policy changes made by companies (in part) as a result of influencing activities supported</narrative></description><reference code="9910-1" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2023-05-01" value="0" year="2023"/><period><period-start iso-date="2023-05-01"/><period-end iso-date="2026-12-31"/><target value="50"/></period><period><period-start iso-date="2024-04-01"/><period-end iso-date="2025-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-04-01"/><period-end iso-date="2026-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-10-01"/><period-end iso-date="2025-12-31"/><actual value="0"/></period></indicator><indicator ascending="1" measure="1"><title><narrative>9910-2</narrative></title><description><narrative>cases of practice changes made by companies (in part) as a result of influencing activities supported</narrative></description><reference code="9910-2" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2023-05-01" value="0" year="2023"/><period><period-start iso-date="2023-05-01"/><period-end iso-date="2026-12-31"/><target value="50"/></period><period><period-start iso-date="2024-04-01"/><period-end iso-date="2025-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-04-01"/><period-end iso-date="2026-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-10-01"/><period-end iso-date="2025-12-31"/><actual value="0"/></period></indicator></result><result aggregation-status="1" type="2"><title><narrative>Climate justice activism-Strength CS</narrative></title><description><narrative>CSOs have strengthened capacity (and maintain and expand their civic space) to engage local, nationally and internationally in influencing on gendered climate justice, natural resources and/or land rights issues in an effective and inclusive way.</narrative></description><indicator ascending="1" measure="1"><title><narrative>9920-1</narrative></title><description><narrative>CSOs who demonstrate strengthened capacity to engage in influencing</narrative></description><reference code="9920-1" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2023-05-01" value="0" year="2023"/><period><period-start iso-date="2023-05-01"/><period-end iso-date="2026-12-31"/><target value="100"/></period><period><period-start iso-date="2024-04-01"/><period-end iso-date="2025-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-04-01"/><period-end iso-date="2026-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-10-01"/><period-end iso-date="2025-12-31"/><actual value="0"/></period></indicator></result><result aggregation-status="1" type="2"><title><narrative>Climate justice activism-citizen voice</narrative></title><description><narrative>Empowered women, men and (indigenous) communities promote, claim and defend their rights in relation to climate justice, natural resources and land rights.</narrative></description><indicator ascending="1" measure="1"><title><narrative>9940-1</narrative></title><description><narrative>women that speak out, take action and claim their rights as a result of activities supported by Oxfam or partners.</narrative></description><reference code="9940-1" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2023-05-01" value="0" year="2023"/><period><period-start iso-date="2023-05-01"/><period-end iso-date="2026-12-31"/><target value="0"/></period><period><period-start iso-date="2024-04-01"/><period-end iso-date="2025-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-04-01"/><period-end iso-date="2026-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-10-01"/><period-end iso-date="2025-12-31"/><actual value="0"/></period></indicator><indicator ascending="1" measure="1"><title><narrative>9940-2</narrative></title><description><narrative>men that speak out, take action and claim their rights as a result of activities supported by Oxfam or partners.</narrative></description><reference code="9940-2" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2023-05-01" value="0" year="2023"/><period><period-start iso-date="2023-05-01"/><period-end iso-date="2026-12-31"/><target value="0"/></period><period><period-start iso-date="2024-04-01"/><period-end iso-date="2025-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-04-01"/><period-end iso-date="2026-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-10-01"/><period-end iso-date="2025-12-31"/><actual value="0"/></period></indicator><indicator ascending="1" measure="1"><title><narrative>9940-5</narrative></title><description><narrative>human rights defenders protected by Oxfam/partners and/or able to continue their work</narrative></description><reference code="9940-5" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2023-05-01" value="0" year="2023"/><period><period-start iso-date="2023-05-01"/><period-end iso-date="2026-12-31"/><target value="0"/></period><period><period-start iso-date="2024-04-01"/><period-end iso-date="2025-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-04-01"/><period-end iso-date="2026-03-31"/><actual value="0"/></period><period><period-start iso-date="2025-10-01"/><period-end iso-date="2025-12-31"/><actual value="0"/></period></indicator></result></iati-activity>
+<iati-activity default-currency="EUR" hierarchy="1" humanitarian="0" last-updated-datetime="2026-12-02T00:00:00" xml:lang="en"><iati-identifier>NL-KVK-27108436-000005</iati-identifier><reporting-org ref="NL-KVK-27108436" secondary-reporter="0" type="21"><narrative>Oxfam Novib</narrative></reporting-org><title><narrative>Promoting and protecting human rights of sexual minorities in Pakistan, Zimbabwe</narrative></title><description type="1"><narrative>This cross-sectoral Oxfam programme seeks to contribute to the equal rights and sexual autonomy for lesbian, gay, bisexual and transgender people (LGBT).
+
+The programme proposes activities that will strengthen the capacity of civil society organisations, groups and networks of LGBT persons so that they can individually and/or collectively speak out on, and challenge infringements of their human rights on the basis of sexual orientation. This includes intolerance, discriminatory practices and laws that prevent them from realizing all of their rights. Such a distinction is important in building awareness, planning and implementing networking efforts, solidarity building, and the advocacy and lobbying promoting the freedom of expression, movement, thought, opinion, and non-discrimination, as well as their right to equality before the law or access to justice. The programme will also work with human rights defenders, women#s rights and LGBT activists, lawyers and youth organizations toward an enabling environment to promote and support the rights of these sexual minorities. Lessons learned in the three countries of implementation will be collected to improve approaches to LGBT rights programming in Muslim and African context.
+
+Project activities will be implemented through three Oxfam Affiliates in three countries: Oxfam Novib in Pakistan, Oxfam Australia in South Africa, and Oxfam Canada in Zimbabwe. Local partners are Naz Male Health Alliance, Sexual Rights Centre, Vovo, The Inner Circle and the Triangle Project.
+
+In all three countries sexual minorities are subjected to discrimination and rights violations whereas for South Africa the sexual rights of women are more limited than those of men.
+
+Main current donor agency is the Netherlands Ministry of Foreign Affairs. Oxfam Novib has provided matching funds.
+</narrative></description><participating-org ref="NL-KVK-27108436" role="4" type="21"><narrative>
+             Oxfam Novib
+            </narrative></participating-org><activity-status code="2"/><activity-date iso-date="2016-01-01" type="2"><narrative>
+             start-actual
+            </narrative></activity-date><contact-info type="1"><organisation><narrative>
+                Oxfam Novib
+              </narrative></organisation><email>REDACTED</email><website>
+              http://www.oxfamnovib.nl
+            </website><mailing-address><narrative>
+                PO box 30919, 2500 GX The Hague, The Netherlands
+              </narrative></mailing-address></contact-info><recipient-region code="998"/><sector code="4" percentage="100" vocabulary="99" vocabulary-uri="http://www.oxfamnovib.nl/Mission-and-vision"><narrative>The right to social and political participation</narrative></sector><sector code="15150" percentage="100" vocabulary="1"/><default-flow-type code="30"/><default-finance-type code="110"/><default-aid-type code="C01" vocabulary="1"/><default-tied-status code="5"/><document-link format="application/http" url="https://atlas.oxfamnovib.nl"><title><narrative>
+                 Atlas project browser
+              </narrative></title><category code="A12"/><language code="en"/><document-date iso-date="2015-01-12"/></document-link></iati-activity>
+<iati-activity xmlns:cerf="http://cerf-gms.unocha.org/CERF01" xml:lang="en" default-currency="USD" hierarchy="1" humanitarian="1" last-updated-datetime="2024-05-01T00:00:00" budget-not-provided="3"><iati-identifier>XM-OCHA-CERF-23-RR-IOM-048</iati-identifier><reporting-org ref="XM-OCHA-CERF" type="40"><narrative>UNOCHA - Central Emergency Response Fund (CERF)</narrative></reporting-org><title><narrative>Multisectoral Response to Humanitarian Needs of Afghan Returnees from Pakistan</narrative></title><description type="1"><narrative>The main objective of this project is to contribute to addressing immediate post-arrival humanitarian needs of vulnerable returnees from Pakistan by providing cash-for-transportation, winterization support, and Camp Coordination and Camp Management (CCCM) services in their destination or place of origin. This IOM project provides activities such as the distribution of cash-for-transportation and conducting Post Distribution Monitoring (PDM), as well as others. The project provides life-saving assistance to 69,560 people, including 17,601 women, 22,049 men, 29,910 children, and 3,508 persons with disabilities.</narrative></description><participating-org ref="XM-OCHA-CERF" role="1" activity-id="XM-OCHA-CERF" type="40" crs-channel-code="41147"><narrative>
+            OCHA Central Emergency Response Fund (CERF)
+          </narrative></participating-org><participating-org ref="XM-DAC-47066" role="2" type="40"><narrative>International Organization for Migration (IOM)</narrative></participating-org><other-identifier ref="23-RR-IOM-048" type="A1"><owner-org ref="XM-OCHA-CERF"><narrative>UN OCHA Central Emergency Response Fund (CERF)</narrative></owner-org></other-identifier><activity-status code="4"/><activity-date iso-date="2023-11-06" type="2"><narrative>2023-11-06</narrative></activity-date><activity-date iso-date="2024-05-05" type="4"><narrative>2024-05-05</narrative></activity-date><contact-info type="1"><organisation><narrative>
+              UN Office for the Coordination of Humanitarian Affairs (OCHA)
+            </narrative></organisation><department><narrative>
+              Central Emergency Response Fund (CERF) secretariat
+            </narrative></department><email>REDACTED</email><website>http://www.unocha.org/cerf/</website><mailing-address><narrative>
+              United Nations Office for the Coordination of Humanitarian Affairs (OCHA), Central Emergency Response Fund (CERF), 2 United Nations Plaza (DC2), East 44th street (13th floor), United Nations, New York, USA
+            </narrative></mailing-address></contact-info><activity-scope code="4"/><recipient-country code="AF" percentage="100"/><humanitarian-scope type="1" vocabulary="99" vocabulary-uri="https://cerf.un.org" code="16"><narrative>AFGHANISTAN        DISPLACEMENT        2023</narrative></humanitarian-scope><collaboration-type code="4"/><default-flow-type code="10"/><default-finance-type code="110"/><default-aid-type code="C01"/><default-tied-status code="5"/><capital-spend percentage="0"/><transaction ref="XM-OCHA-CERF-23-RR-IOM-048" humanitarian="1"><transaction-type code="3"/><transaction-date iso-date="2023-12-18"/><value currency="USD" value-date="2023-12-18">300000.0000</value><description><narrative>
+            Disbursement to CERF Project Multisectoral Response to Humanitarian Needs of Afghan Returnees from Pakistan</narrative></description><provider-org ref="XM-OCHA-CERF" type="40"><narrative>OCHA Central Emergency Response Fund (CERF)</narrative></provider-org><receiver-org ref="XM-DAC-47066"><narrative>International Organization for Migration (IOM)</narrative></receiver-org><disbursement-channel code="2"/><sector vocabulary="1" code="72050"/></transaction><transaction ref="XM-OCHA-CERF-23-RR-IOM-048" humanitarian="1"><transaction-type code="3"/><transaction-date iso-date="2023-12-18"/><value currency="USD" value-date="2023-12-18">680000.0000</value><description><narrative>
+            Disbursement to CERF Project Multisectoral Response to Humanitarian Needs of Afghan Returnees from Pakistan</narrative></description><provider-org ref="XM-OCHA-CERF" type="40"><narrative>OCHA Central Emergency Response Fund (CERF)</narrative></provider-org><receiver-org ref="XM-DAC-47066"><narrative>International Organization for Migration (IOM)</narrative></receiver-org><disbursement-channel code="2"/><sector vocabulary="1" code="72010"/></transaction><transaction ref="XM-OCHA-CERF-23-RR-IOM-048" humanitarian="1"><transaction-type code="3"/><transaction-date iso-date="2023-12-18"/><value currency="USD" value-date="2023-12-18">1020000.0000</value><description><narrative>
+            Disbursement to CERF Project Multisectoral Response to Humanitarian Needs of Afghan Returnees from Pakistan</narrative></description><provider-org ref="XM-OCHA-CERF" type="40"><narrative>OCHA Central Emergency Response Fund (CERF)</narrative></provider-org><receiver-org ref="XM-DAC-47066"><narrative>International Organization for Migration (IOM)</narrative></receiver-org><disbursement-channel code="2"/><sector vocabulary="1" code="72010"/></transaction><document-link format="application/pdf" url="https://www.unocha.org/cerf/sites/default/files/CERF/HCRCReports/23-RR-AFG-61962-NR01_Afghanistan_RCHC.Report.pdf"><title><narrative>
+                RESIDENT / HUMANITARIAN COORDINATOR REPORT ON THE USE OF CERF FUNDS AFGHANISTAN        RAPID RESPONSE        DISPLACEMENT        2023</narrative></title><category code="A07"/></document-link><conditions attached="1"><condition type="2"><narrative>CERF funding is based on an agreed proposal, including specific planned outcomes and outputs.</narrative></condition></conditions><result type="1" aggregation-status="0"><title><narrative>Output 2</narrative></title><description><narrative>Winterization support through cash assistance delivered to vulnerable Afghan returnees from Pakistan and host communities in the areas of return in Afghanistan.</narrative></description><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 2.1</narrative></title><description><narrative>Cash.1a Number of people receiving multi-purpose cash (Cash for Winterization)</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 2.2</narrative></title><description><narrative>Cash.1b Total value of multi-purpose cash distributed in USD (cash for Winterization)</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 2.3</narrative></title><description><narrative>AP.4b Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator></result><result type="1" aggregation-status="0"><title><narrative>Output 1</narrative></title><description><narrative>Cash-for-transportation provided to vulnerable Afghan returnees from Pakistan</narrative></description><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 1.1</narrative></title><description><narrative>Cash.1a Number of people receiving multi-purpose cash (cash for transportation)</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 1.2</narrative></title><description><narrative>Cash.1b Total value of multi-purpose cash distributed in USD (cash for transportation)</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 1.3</narrative></title><description><narrative>AP.5b Percentage of Afghan returnees who state that they were able to access cash-based intervention services in a safe, accessible, accountable, and participatory manner.</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator></result><result type="1" aggregation-status="0"><title><narrative>Output 3</narrative></title><description><narrative>Enhanced CCCM support and strengthened “returnees-local authorities-host community” nexus for long-term solutions for vulnerable returnees across Jalalabad (Torkham) and Kandahar (Spin Boldak)</narrative></description><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 3.1</narrative></title><description><narrative>Number of displacement-affected individuals provided with CCCM support</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 3.2</narrative></title><description><narrative>Number of people supported through awareness raising, information desk/team and service mapping</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator><indicator measure="5" ascending="1" aggregation-status="0"><title><narrative>Indicator 3.3</narrative></title><description><narrative>CM.5 Number of people (target populations) receiving training on CCCM (including local Authorities)</narrative></description><period><period-start iso-date="2023-11-06"/><period-end iso-date="2024-05-05"/></period></indicator></result></iati-activity>
+<iati-activity default-currency="EUR" hierarchy="2" humanitarian="0" last-updated-datetime="2026-12-02T00:00:00" xml:lang="en"><iati-identifier>NL-KVK-27108436-A-04755-19:PK</iati-identifier><reporting-org ref="NL-KVK-27108436" secondary-reporter="0" type="21"><narrative>Oxfam Novib</narrative></reporting-org><title><narrative>OGB in Pakistan - Global costs (GALS)</narrative></title><description type="1"><narrative>Oxfam Novib and its partners, Bedari and Indus Resource Center (IRC), will implement the MTBA programme in four Union Councils (UC), namely  Larkana and Shikarpur in Northern Sindh and Muzaffargarh and Lodhran in South Punjab. Over the 5 years of implementation, the programme will target a total of 80 villages.
+Review of secondary literature indicates that the issue of child marriage is multilayered, spanning socio-cultural, religious, economic and legal dimensions. Any effective measures to address it, therefore, need to be multi-pronged confronting these various dimensions. Moreover, social norms and values, including honour and tradition, are major factors that play a role in early marriage. Therefore, interventions need to be comprehensive, with multiple entry-points, and, moreover, be firmly rooted with the local context. It is for this reason that the MTBA in Pakistan emphasises creating awareness and promoting harmful norms change whilst contributing to a more egalitarian and safe environment for adolescent girls. The MTBA will sensitise and build the capacity of youth to claim their rights and to protect themselves from child marriage.
+
+The project is aimed ataddressing the issue of child marriages through multi-pronged strategies. Its planned outcomes are:
+Outcome 1:  Young people are better informed about SRHR, including adverse effects of child marriage and empowered to voice their needs and rights
+Outcome 2: Increased access to formal education for  girls at risk of and affected by child marriage
+Outcome 3: Increased access to economic opportunities for girls at risk of and affected by child marriage, and their families
+Outcome 4: Increased access to child protection systems for girls at risk of and affected by child marriage
+Outcome 5: Increased utilization of SRHR services that are responsive to the needs of young people, particular girls at risk of-, and affected by child marriage
+Outcome 6: Increased engagement and collective social action against child marriage and in support of ASRHR
+Outcome 7: Supportive rights-based legal and policy environment against child marriage and
+empowered to voice their needs and rights
+Outcome 2: Increased access to formal education for  girls at risk of and affected by child marriage
+Outcome 3: Increased access to economic opportunities for girls at risk of and affected by child marriage, and their families
+Outcome 4: Increased access to child protection systems for girls at risk of and affected by child marriage
+Outcome 5: Increased utilization of SRHR services that are responsive to the needs of young people, particular girls at risk of-, and affected by child marriage
+Outcome 6: Increased engagement and collective social action against child marriage and in support of ASRHR
+Outcome 7: Supportive rights-based legal and policy environment against child marriage</narrative></description><participating-org ref="NL-KVK-27108436" role="2" type="21"><narrative>Oxfam Novib</narrative></participating-org><participating-org ref="GB-CHC-202918" role="4" type="21"><narrative>Oxfam Great Britain</narrative><narrative>Oxfam Great Britain is a member of Oxfam International, a confederation of independent national organisations working in more than 90 countries. Oxfam works on six goals that support the shared vision of a just world without poverty:  help people claim their right to a better life; champion equal rights for women; saving lives, now and in the future; safeguard global food supplies; help people claim a fairer share of natural resources; and increase money for basic services. For 70 years, Oxfam has been running emergency responses, development projects and campaigning at the grass roots level to tackle poverty.</narrative></participating-org><participating-org ref="NL-KVK-41201463" role="1" type="10"><narrative>Save the Children International SCI</narrative></participating-org><participating-org ref="NL-KVK-27108436" role="3" type="21"><narrative>Oxfam Novib</narrative></participating-org><activity-status code="4"/><activity-date iso-date="2018-01-01" type="1"><narrative>start-planned</narrative></activity-date><activity-date iso-date="2018-01-01" type="2"><narrative>start-actual</narrative></activity-date><activity-date iso-date="2020-12-31" type="3"><narrative>end-planned</narrative></activity-date><activity-date iso-date="2020-12-31" type="4"><narrative>end-actual</narrative></activity-date><contact-info type="1"><organisation><narrative>
+                Oxfam Novib
+              </narrative></organisation><email>REDACTED</email><website>
+              http://www.oxfamnovib.nl
+            </website><mailing-address><narrative>
+                PO box 30919, 2500 GX The Hague, The Netherlands
+              </narrative></mailing-address></contact-info><recipient-country code="PK"><narrative>Pakistan</narrative></recipient-country><sector code="2" percentage="100" vocabulary="99" vocabulary-uri="http://www.oxfamnovib.nl"><narrative>The right to basic social services</narrative></sector><sector code="11110" percentage="100" vocabulary="1"/><tag code="5" vocabulary="2"/><policy-marker code="9" significance="0" vocabulary="1"/><default-flow-type code="30"/><default-finance-type code="110"/><default-aid-type code="C01" vocabulary="1"/><default-tied-status code="5"/><budget type="2"><period-start iso-date="2018-01-01"/><period-end iso-date="2018-12-31"/><value currency="EUR" value-date="2026-12-02">40000 </value></budget><budget type="2"><period-start iso-date="2019-01-01"/><period-end iso-date="2019-12-31"/><value currency="EUR" value-date="2026-12-02">-20000</value></budget><transaction><transaction-type code="1"/><transaction-date iso-date="2018-03-01"/><value value-date="2018-03-01">20000</value><description><narrative>
+                 incoming transaction
+                </narrative></description><provider-org provider-activity-id="NL-KVK-41201463-MTBA" ref="NL-KVK-41201463"><narrative>Save the Children International SCI</narrative></provider-org></transaction><transaction><transaction-type code="3"/><transaction-date iso-date="2018-03-01"/><value value-date="2018-03-01">20000</value><description><narrative>Save the Children back donor</narrative></description><receiver-org ref="GB-CHC-202918"><narrative>Oxfam Great Britain</narrative></receiver-org></transaction><document-link format="application/http" url="https://atlas.oxfamnovib.nl/#/project/A-04755-19:PK"><title><narrative>
+                 Atlas project browser
+              </narrative></title><category code="A12"/><language code="en"/><document-date iso-date="2015-12-11"/></document-link><legacy-data name="profit-centre" value="0000007868"/><legacy-data name="project" value="A-04755"/><legacy-data name="project-name" value="Marriage: No Childs Play"/><legacy-data name="oxfamnovib-view-type" value="EXT"/><legacy-data name="grant-reference" value="1000922"/><result aggregation-status="1" type="1"><title><narrative>4380</narrative></title><description><narrative>Projects and programmes more effective:  # cases where Oxfam Novib/partners implement recommendations derived from learning trajectories on SRHR</narrative></description><indicator ascending="1" measure="1"><title><narrative>4380-A</narrative></title><description><narrative>evidence products (track records, cases, evaluations etc.) produced that assess Oxfam Novib’s programmes and projects effectiveness and quality</narrative></description><reference code="4380-A" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2018-01-01" value="0" year="2018"/><period><period-start iso-date="2018-01-01"/><period-end iso-date="2020-12-31"/><target value="5"/></period><period><period-start iso-date="2016-01-01"/><period-end iso-date="2020-12-31"/><actual value="0"/></period><period><period-start iso-date="2018-01-01"/><period-end iso-date="2018-12-31"/><actual value="0"/></period></indicator></result><result aggregation-status="1" type="2"><title><narrative>4380</narrative></title><description><narrative>Projects and programmes more effective:  # cases where Oxfam Novib/partners implement recommendations derived from learning trajectories on SRHR</narrative></description><indicator ascending="1" measure="1"><title><narrative>4380-1</narrative></title><description><narrative>cases where Oxfam Novib/partners implement recommendations derived from learning trajectories on SRHR</narrative></description><reference code="4380-1" indicator-uri="https://oxfam.box.com/s/2l7ktb7otlfcoflkmqp9gp4eg68oexgn" vocabulary="99"/><baseline iso-date="2018-01-01" value="0" year="2018"/><period><period-start iso-date="2018-01-01"/><period-end iso-date="2020-12-31"/><target value="5"/></period><period><period-start iso-date="2016-01-01"/><period-end iso-date="2020-12-31"/><actual value="0"/></period><period><period-start iso-date="2018-01-01"/><period-end iso-date="2018-12-31"/><actual value="0"/></period></indicator></result></iati-activity>
+
+</iati-activities>
