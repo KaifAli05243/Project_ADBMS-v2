@@ -2,6 +2,8 @@
 -- 02_staging.sql   (MySQL 8.0+)   Project: IATI Aid Activities - Pakistan
 -- Purpose : create RAW staging tables (everything stored as text exactly as shredded)
 --           and bulk-load the CSVs produced by etl/00_xml_to_csv.py
+-- Run order: AFTER 01_ddl.sql.  Collation of stg_* is utf8mb4_bin (byte-exact); final tables are utf8mb4_0900_ai_ci,
+--            so Task 3 joins on text columns need an explicit COLLATE.
 -- Note    : authored during Task 1 because profiling (profile.sql) runs on these
 --           tables; Task 3 adds the row-count reconciliation on top of them.
 -- Design  : stg_* = no PK/FK/CHECK on purpose (fidelity: never reject a raw row).
@@ -9,8 +11,8 @@
 --           activity_seq is the ONLY non-text column: a surrogate key made by the shredder,
 --           needed because <iati-identifier> is NOT unique in the raw file.
 -- =====================================================================
-DROP DATABASE IF EXISTS iati_pk;
-CREATE DATABASE iati_pk CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+-- (v2) Non-destructive: 01_ddl.sql owns the database and the final tables; this script only (re)creates stg_* tables.
+CREATE DATABASE IF NOT EXISTS iati_pk CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
 USE iati_pk;
 
 -- ---- one-time server/client prerequisites for LOAD DATA LOCAL INFILE ----
@@ -18,6 +20,7 @@ USE iati_pk;
 -- Workbench: Manage Connections > your connection > Advanced > Others:  OPT_LOCAL_INFILE=1
 -- Check   :  SHOW VARIABLES LIKE 'local_infile';  -> ON
 
+DROP TABLE IF EXISTS stg_activity;
 CREATE TABLE stg_activity (
   activity_seq                 INT NOT NULL,
   iati_identifier              VARCHAR(255),
@@ -46,12 +49,14 @@ CREATE TABLE stg_activity (
   n_title_narratives           VARCHAR(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_activity_date;
 CREATE TABLE stg_activity_date (
   activity_seq                 INT NOT NULL,
   date_type                    VARCHAR(255),
   iso_date                     VARCHAR(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_participating_org;
 CREATE TABLE stg_participating_org (
   activity_seq                 INT NOT NULL,
   org_ref                      VARCHAR(255),
@@ -62,6 +67,7 @@ CREATE TABLE stg_participating_org (
   crs_channel_code             VARCHAR(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_sector;
 CREATE TABLE stg_sector (
   activity_seq                 INT NOT NULL,
   sector_code                  VARCHAR(255),
@@ -70,12 +76,14 @@ CREATE TABLE stg_sector (
   sector_name                  TEXT
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_recipient_country;
 CREATE TABLE stg_recipient_country (
   activity_seq                 INT NOT NULL,
   country_code                 VARCHAR(255),
   percentage                   VARCHAR(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_recipient_region;
 CREATE TABLE stg_recipient_region (
   activity_seq                 INT NOT NULL,
   region_code                  VARCHAR(255),
@@ -84,6 +92,7 @@ CREATE TABLE stg_recipient_region (
   region_name                  TEXT
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_transaction;
 CREATE TABLE stg_transaction (
   activity_seq                 INT NOT NULL,
   tx_ref                       TEXT,
@@ -113,6 +122,7 @@ CREATE TABLE stg_transaction (
   n_recipient_countries        VARCHAR(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_budget;
 CREATE TABLE stg_budget (
   activity_seq                 INT NOT NULL,
   budget_type                  VARCHAR(255),
@@ -124,6 +134,7 @@ CREATE TABLE stg_budget (
   value_date                   VARCHAR(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_location;
 CREATE TABLE stg_location (
   activity_seq                 INT NOT NULL,
   location_ref                 VARCHAR(255),
@@ -142,12 +153,14 @@ CREATE TABLE stg_location (
   point_pos                    VARCHAR(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_related_activity;
 CREATE TABLE stg_related_activity (
   activity_seq                 INT NOT NULL,
   related_ref                  VARCHAR(255),
   related_type                 VARCHAR(255)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 
+DROP TABLE IF EXISTS stg_policy_marker;
 CREATE TABLE stg_policy_marker (
   activity_seq                 INT NOT NULL,
   marker_code                  VARCHAR(255),
