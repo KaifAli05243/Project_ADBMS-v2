@@ -1,0 +1,211 @@
+%% schema.mmd - IATI Pakistan, normalised schema (Task 2)   Group 04
+%% Render: paste into https://mermaid.live  (Actions > PNG/SVG) or view on GitHub (```mermaid fence).
+%% Legend: ||--o{ = one-to-many (mandatory parent) ; |o--o{ = optional parent ; ||--o| = one-to-zero-or-one
+%% Only key and notable columns are drawn; full column lists are in sql/01_ddl.sql.
+erDiagram
+    ORGANISATION ||--o{ ORGANISATION_ALIAS : "also spelled"
+    ORGANISATION ||--o{ ACTIVITY : "publishes"
+    ORGANISATION ||--o{ ACTIVITY_ORG : "takes part"
+    ORGANISATION ||--o{ AID_TRANSACTION : "provides"
+    ORGANISATION ||--o{ AID_TRANSACTION : "receives"
+    REF_ORGANISATION_TYPE |o--o{ ORGANISATION : "typed as"
+
+    ACTIVITY ||--o{ ACTIVITY_ORG : "has"
+    ACTIVITY ||--o{ ACTIVITY_DATE : "has"
+    ACTIVITY ||--o{ ACTIVITY_SECTOR : "split into"
+    ACTIVITY ||--o{ ACTIVITY_COUNTRY : "targets"
+    ACTIVITY ||--o{ ACTIVITY_REGION : "targets"
+    ACTIVITY ||--o{ ACTIVITY_POLICY_MARKER : "marked with"
+    ACTIVITY ||--o{ ACTIVITY_RELATION : "links from"
+    ACTIVITY |o--o{ ACTIVITY_RELATION : "resolves to"
+    ACTIVITY ||--o{ ACTIVITY_BUDGET : "plans"
+    ACTIVITY ||--o{ AID_TRANSACTION : "records"
+    ACTIVITY ||--o{ ACTIVITY_LOCATION : "happens at"
+    ACTIVITY ||--o| ACTIVITY_FINANCIAL_SUMMARY : "summarised by (denormalised)"
+
+    REF_ACTIVITY_STATUS ||--o{ ACTIVITY : "status"
+    REF_COLLABORATION_TYPE |o--o{ ACTIVITY : "default collaboration"
+    REF_AID_TYPE |o--o{ ACTIVITY : "default aid type"
+    REF_FINANCE_TYPE |o--o{ ACTIVITY : "default finance type"
+    REF_FLOW_TYPE |o--o{ ACTIVITY : "default flow type"
+    REF_CURRENCY |o--o{ ACTIVITY : "default currency"
+
+    REF_ORGANISATION_ROLE ||--o{ ACTIVITY_ORG : "role"
+    REF_ACTIVITY_DATE_TYPE ||--o{ ACTIVITY_DATE : "date type"
+    REF_SECTOR ||--o{ ACTIVITY_SECTOR : "sector"
+    REF_COUNTRY ||--o{ ACTIVITY_COUNTRY : "country"
+    REF_REGION ||--o{ ACTIVITY_REGION : "region"
+    REF_POLICY_MARKER ||--o{ ACTIVITY_POLICY_MARKER : "marker"
+    REF_CURRENCY |o--o{ ACTIVITY_BUDGET : "currency"
+
+    REF_TRANSACTION_TYPE ||--o{ AID_TRANSACTION : "type"
+    REF_CURRENCY ||--o{ AID_TRANSACTION : "currency"
+    REF_COUNTRY |o--o{ AID_TRANSACTION : "recipient country"
+    REF_AID_TYPE |o--o{ AID_TRANSACTION : "aid type"
+    REF_FINANCE_TYPE |o--o{ AID_TRANSACTION : "finance type"
+    REF_FLOW_TYPE |o--o{ AID_TRANSACTION : "flow type"
+
+    ORGANISATION {
+        int org_id PK
+        varchar org_key UK
+        varchar org_ref UK
+        varchar canonical_name
+        tinyint org_type_code FK
+    }
+    ORGANISATION_ALIAS {
+        int alias_id PK
+        int org_id FK
+        varchar alias_name
+    }
+    ACTIVITY {
+        int activity_id PK
+        varchar iati_identifier UK
+        int source_seq UK
+        int reporting_org_id FK
+        varchar title
+        tinyint status_code FK
+        char default_currency FK
+        tinyint hierarchy_level
+        tinyint is_humanitarian
+        enum scope_basis
+        tinyint is_pakistan_scope "generated"
+        datetime last_updated_at
+    }
+    ACTIVITY_DATE {
+        int activity_date_id PK
+        int activity_id FK
+        tinyint date_type_code FK
+        date date_value
+        tinyint is_placeholder
+    }
+    ACTIVITY_ORG {
+        int activity_id PK
+        int org_id PK
+        tinyint role_code PK
+        varchar crs_channel_code
+    }
+    ACTIVITY_SECTOR {
+        int activity_id PK
+        varchar vocabulary_code PK
+        varchar sector_code PK
+        decimal percentage
+    }
+    ACTIVITY_COUNTRY {
+        int activity_id PK
+        char country_code PK
+        decimal percentage
+    }
+    ACTIVITY_REGION {
+        int activity_id PK
+        varchar vocabulary_code PK
+        varchar region_code PK
+        decimal percentage
+    }
+    ACTIVITY_POLICY_MARKER {
+        int activity_id PK
+        varchar vocabulary_code PK
+        varchar marker_code PK
+        tinyint significance
+    }
+    ACTIVITY_RELATION {
+        int activity_id PK
+        varchar related_identifier PK
+        tinyint relation_type_code PK
+        int related_activity_id FK
+    }
+    ACTIVITY_BUDGET {
+        int budget_id PK
+        int activity_id FK
+        tinyint budget_type
+        date period_start
+        date period_end
+        decimal amount
+        char currency_code FK
+        tinyint is_date_suspect
+    }
+    AID_TRANSACTION {
+        int tx_id PK
+        int activity_id FK
+        tinyint tx_type_code FK
+        date tx_date
+        decimal amount
+        char currency_code FK
+        int provider_org_id FK
+        int receiver_org_id FK
+        char recipient_country_code FK
+        smallint tx_year "generated"
+    }
+    ACTIVITY_LOCATION {
+        int location_id PK
+        int activity_id FK
+        decimal latitude
+        decimal longitude
+        tinyint in_pk_bbox "generated"
+        tinyint is_coord_suspect
+    }
+    ACTIVITY_FINANCIAL_SUMMARY {
+        int activity_id PK
+        int n_transactions
+        decimal usd_commitment
+        decimal usd_disbursement
+        decimal delivery_rate "generated"
+    }
+    REF_ACTIVITY_STATUS {
+        tinyint status_code PK
+        varchar label
+    }
+    REF_TRANSACTION_TYPE {
+        tinyint tx_type_code PK
+        varchar label
+    }
+    REF_ORGANISATION_TYPE {
+        tinyint org_type_code PK
+        varchar label
+    }
+    REF_ORGANISATION_ROLE {
+        tinyint role_code PK
+        varchar label
+    }
+    REF_ACTIVITY_DATE_TYPE {
+        tinyint date_type_code PK
+        varchar label
+    }
+    REF_CURRENCY {
+        char currency_code PK
+        varchar currency_name
+    }
+    REF_COUNTRY {
+        char country_code PK
+        varchar country_name
+    }
+    REF_SECTOR {
+        varchar vocabulary_code PK
+        varchar sector_code PK
+        varchar sector_name
+    }
+    REF_REGION {
+        varchar vocabulary_code PK
+        varchar region_code PK
+        varchar region_name
+    }
+    REF_POLICY_MARKER {
+        varchar vocabulary_code PK
+        varchar marker_code PK
+        varchar marker_name
+    }
+    REF_AID_TYPE {
+        varchar aid_type_code PK
+        varchar label
+    }
+    REF_FINANCE_TYPE {
+        smallint finance_type_code PK
+        varchar label
+    }
+    REF_FLOW_TYPE {
+        smallint flow_type_code PK
+        varchar label
+    }
+    REF_COLLABORATION_TYPE {
+        tinyint collaboration_type_code PK
+        varchar label
+    }
