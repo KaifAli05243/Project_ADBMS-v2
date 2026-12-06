@@ -1,5 +1,5 @@
 -- =====================================================================
--- 01_ddl.sql    (MySQL 8.0.16+; written for 8.0.46)
+-- 01_ddl.sql    (MySQL 8.0.16+; written for 8.0.46)    VERSION v2 (see docs/normalisation_notes.md change log)
 -- Project : IATI Aid Activities - Pakistan   | Group 04, Section B
 -- Task 2  : Normalised schema (3NF, BCNF where practical) + constraints
 -- Run order: 01_ddl.sql  ->  02_staging.sql  ->  03_transform.sql ...
@@ -90,7 +90,7 @@ CREATE TABLE ref_sector (
 
 CREATE TABLE ref_region (
   vocabulary_code VARCHAR(5)   NOT NULL,
-  region_code     VARCHAR(20)  NOT NULL,
+  region_code     VARCHAR(40)  NOT NULL,
   region_name     VARCHAR(300) NULL,
   PRIMARY KEY (vocabulary_code, region_code)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
@@ -257,7 +257,7 @@ CREATE TABLE activity_country (
 CREATE TABLE activity_region (
   activity_id      INT UNSIGNED NOT NULL,
   vocabulary_code  VARCHAR(5)   NOT NULL,
-  region_code      VARCHAR(20)  NOT NULL,
+  region_code      VARCHAR(40)  NOT NULL,
   percentage       DECIMAL(6,2) NULL,                   -- 2 source rows exceed 100 -> NULL + log
   PRIMARY KEY (activity_id, vocabulary_code, region_code),
   CONSTRAINT fk_aregion_activity FOREIGN KEY (activity_id) REFERENCES activity (activity_id) ON DELETE CASCADE,
@@ -335,6 +335,7 @@ CREATE TABLE aid_transaction (
   recipient_country_code    CHAR(2)       NULL,
   is_humanitarian           TINYINT(1)    NULL,
   is_date_suspect           TINYINT(1)    NOT NULL DEFAULT 0,   -- 1 = date before 1990 or after the file date
+  is_amount_outlier         TINYINT(1)    NOT NULL DEFAULT 0,   -- 1 = |amount| extreme for its currency (log10 z-score > 3); kept, never deleted
   tx_year                   SMALLINT GENERATED ALWAYS AS (YEAR(tx_date)) STORED,   -- derived column, indexed for time queries
   PRIMARY KEY (tx_id),
   CONSTRAINT fk_tx_activity  FOREIGN KEY (activity_id)            REFERENCES activity (activity_id) ON DELETE CASCADE,
