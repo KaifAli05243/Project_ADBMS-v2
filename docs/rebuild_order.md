@@ -41,3 +41,6 @@
 | Error 1175 on UPDATE | `SET SQL_SAFE_UPDATES = 0;` (the script already does this per session) |
 | Error 1267 "Illegal mix of collations" | send the statement; a text comparison needs an explicit `COLLATE` |
 | V2 shows `PROBLEM` | `raw_rows <> staging_rows` → staging load incomplete: re-run the failing `LOAD DATA` |
+### Task 6: Triggers and Procedures
+- **Final Step:** Run `sql/09_triggers.sql` **LAST**, *after* `03_verify.sql`. 
+  *Reason:* The triggers depend on the final `activity_financial_summary` table being fully populated and verified. Running them before the data is loaded will cause them to miss historical updates.
