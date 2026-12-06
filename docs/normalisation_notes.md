@@ -190,4 +190,8 @@ Rough bounding box (lat 23.5–37.2, lon 60.8–77.9). Used by the geographic qu
 ## 9. Schema change log (Section 7: record every change after Checkpoint 1)
 | Date | Change | Reason | Affected scripts |
 |---|---|---|---|
-| ⚠️ FILL IN | *(none yet — v1)* | | |
+| v1 | Initial schema (Checkpoint 1) | — | `01_ddl.sql` |
+| v2 | `activity_region.region_code` and `ref_region.region_code` widened `VARCHAR(20)` → `VARCHAR(40)` | Task 3 profiling found region codes up to 31 characters; load would fail in strict mode | `01_ddl.sql` |
+| v2 | Added `aid_transaction.is_amount_outlier` | Task 3 rule R33: extreme amounts are flagged, never deleted | `01_ddl.sql`, `03_transform.sql` |
+| v2 | `02_staging.sql` made non-destructive (no `DROP DATABASE`) | `01_ddl.sql` must be able to run before it | `02_staging.sql` |
+| v2 | `03_transform.sql` adds `stg_row_id` (auto-increment key) to 10 staging tables | identify exactly which raw row was rejected | `03_transform.sql` |
