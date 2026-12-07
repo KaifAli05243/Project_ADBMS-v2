@@ -1,0 +1,11 @@
+scope,issue,n_flagged,n_total,pct
+Transactions,Currency blank in source (inherited),110648.0,327096.0,33.8
+Transactions,No provider organisation,58141.0,327096.0,17.8
+Transactions,No receiver organisation,79018.0,327096.0,24.2
+Transactions,Humanitarian flag unknown,271516.0,327096.0,83.0
+Transactions,Suspect date (before 1990 or after file date),852.0,327096.0,0.3
+Activities,No transactions at all,961.0,11034.0,8.7
+Activities,No evidence of Pakistan (out of scope),1667.0,11034.0,15.1
+Activities,No last-updated timestamp,1414.0,11034.0,12.8
+Locations,No usable coordinates,14238.0,34017.0,41.9
+Locations,Coordinates outside Pakistan box,11705.0,19779.0,59.2
